@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casa Raíz | Regalos con alma</title>
+<meta name="description" content="Casa Raíz · Regalos con alma. Línea Navidad y regalos y decoración para el hogar. San Rafael, Mendoza.">
+<link rel="icon" href="8d6ab9d9ca.webp">
+<style>
+:root{--ink:#342f2a;--muted:#81796f;--cream:#f7f4ef;--sand:#e9e1d6;--clay:#a66f55;--white:#fff;--olive:#6b7448;--olive-dark:#565e38;--olive-soft:#e4e6d5;--brown:#5c3820;--gold:#b89a5a;--gold-soft:#efe5cc;--gold-line:#d6c18f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.topbar{background:var(--olive);text-align:center;padding:9px 15px;font-size:11px;letter-spacing:1.6px;color:#f2f0e6}
+.header{max-width:1180px;margin:auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand img{height:150px;width:auto}
+nav{display:flex;gap:25px;font-size:13px;color:#625b53}nav a{padding:4px 0;border-bottom:1px solid transparent}nav a:hover{border-color:var(--olive);color:var(--olive-dark)}
+nav a.xmas-link{color:var(--olive-dark)}nav a.xmas-link:before{content:"✦ ";color:var(--gold)}
+.hero{max-width:1180px;margin:0 auto;padding:4px 28px 48px;display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center}
+.hero-copy{padding:0 1vw;text-align:center}
+.hero-logo{height:230px;width:auto;margin:0 auto 14px}
+.hero p{margin-left:auto;margin-right:auto}
+@media(min-width:761px){.hero-copy .eyebrow{display:none}.header .brand{visibility:hidden;height:40px;overflow:hidden}.header{padding:18px 28px 6px}}.eyebrow{font-size:11px;letter-spacing:2.5px;color:var(--clay);text-transform:uppercase}
+.hero h1{font:normal clamp(32px,3.3vw,44px)/1.15 Georgia,serif;margin:14px 0 16px}.hero h1 em{color:var(--olive);font-style:italic}
+.hero p{color:var(--muted);line-height:1.8;max-width:430px;font-size:14px}
+.cta{display:inline-block;background:var(--ink);color:#fff;padding:14px 22px;margin-top:13px;font-size:12px;letter-spacing:1px;transition:background .2s}.cta:hover{background:var(--olive-dark)}
+.cta.ghost{background:transparent;color:var(--olive-dark);border:1px solid var(--olive);margin-left:8px}.cta.ghost:hover{background:var(--olive);color:#fff}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:215px 215px;gap:12px;padding:12px;background:#fff;border:1px solid var(--gold-line);box-shadow:0 10px 30px #5c382012}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block;min-width:0}.mosaic img:first-child{grid-row:span 2}
+.strip{background:var(--olive-soft)}
+.strip ul{max-width:1180px;margin:0 auto;padding:18px 28px;list-style:none;display:flex;justify-content:space-around;gap:16px;flex-wrap:wrap;font-size:12px;letter-spacing:1px;color:var(--olive-dark);text-transform:uppercase}
+.strip li:before{content:"♥";margin-right:8px;color:var(--clay)}
+.finder{max-width:1180px;margin:0 auto;padding:30px 28px 0}
+.search{width:100%;border:1px solid #ded6cb;background:#fff;padding:14px 16px;font-size:14px;outline:none}.search:focus{border-color:var(--olive)}
+
+/* portadas de sección */
+.banner{max-width:1180px;margin:40px auto 0;padding:0 28px}.banner img{width:100%;height:auto;box-shadow:0 10px 30px #5c382014}
+.cover{position:relative;max-width:1180px;margin:40px auto 0;padding:56px 28px 50px;text-align:center;overflow:hidden}
+.cover.xmas{background:radial-gradient(ellipse at 50% 20%,#fdf9ef 0%,#f3ead8 55%,#e9dcc2 100%)}
+.cover.xmas:before{content:"";position:absolute;inset:14px;border:1px solid var(--gold-line);pointer-events:none}
+.cover.xmas:after{content:"";position:absolute;inset:20px;border:1px solid #e6d7b3;pointer-events:none}
+.cover .logo{height:170px;margin:0 auto 10px}
+.cover h2{font:normal clamp(30px,4.4vw,48px) Georgia,serif;letter-spacing:.22em;margin:6px 0 10px;color:var(--brown)}
+.cover p.sub{font:italic 17px Georgia,serif;color:#6e6255;margin:0}
+.cover .rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto 0;color:var(--gold);font-size:14px}
+.cover .rule:before,.cover .rule:after{content:"";width:90px;height:1px;background:var(--gold-line)}
+.stars span{position:absolute;color:var(--gold);opacity:.55;font-size:14px}
+.cover .tags{margin-top:20px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--olive-dark)}
+.cover.home{background:var(--sand);padding:42px 28px 38px}
+.cover.home h2{font-size:clamp(26px,3.6vw,38px);letter-spacing:.12em}
+.cover.home .rule{color:var(--olive)}.cover.home .rule:before,.cover.home .rule:after{background:#c9cdb4}
+
+.section{max-width:1180px;margin:0 auto;padding:26px 28px 60px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px;justify-content:center}
+.filter{border:1px solid #ded6cb;background:transparent;padding:11px 15px;color:#5e554c;font-size:12px;cursor:pointer}
+.filter:hover{border-color:var(--olive)}.filter.active{background:var(--olive);color:#fff;border-color:var(--olive)}
+.xmas-sec .filter.active{background:var(--olive-dark);border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{background:#fff;padding-bottom:17px;display:flex;flex-direction:column;transition:box-shadow .2s}.product:hover{box-shadow:0 8px 22px #5c38201a}
+.xmas-sec .product{border-top:2px solid var(--gold-soft)}
+.photo{aspect-ratio:16/15;position:relative;overflow:hidden;background:var(--sand);cursor:zoom-in}
+.xmas-sec .photo{aspect-ratio:4/3}
+.xmas-sec .grid{grid-template-columns:repeat(3,1fr);gap:22px}
+.lightwrap{position:absolute;left:10px;bottom:10px}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s,opacity .25s}.product:hover .photo img{transform:scale(1.04)}
+.badges{position:absolute;top:12px;left:12px;right:12px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.badge{background:#f7f4ef;padding:7px 9px;font-size:9px;letter-spacing:1px;text-transform:uppercase}
+.badge.out{background:var(--ink);color:#fff}
+.badge.lights{background:linear-gradient(90deg,#7a5a1f,#c9a24b);color:#fff8e6;box-shadow:0 0 14px #f3d27a99;animation:glow 2.4s ease-in-out infinite}@keyframes glow{50%{box-shadow:0 0 22px #f7dc8acc}}
+.desc .lt{display:block;color:#8a6a28;font-weight:bold;margin-top:4px}
+.price.ask{font-size:13px;color:var(--olive-dark)}
+.badge.gold{background:var(--gold-soft);color:#6e5526;border:1px solid var(--gold-line)}
+.more{position:absolute;bottom:10px;right:10px;background:#fffd;font-size:10px;padding:5px 8px;letter-spacing:.5px}
+.product.soldout .photo img{filter:grayscale(.6) opacity(.7)}
+.product h3{font:normal 17px Georgia,serif;margin:15px 14px 6px}
+.desc{font-size:11px;color:var(--muted);margin:0 14px 10px;min-height:14px}
+.variants{display:flex;gap:6px;flex-wrap:wrap;margin:0 14px 12px}
+.var{display:flex;align-items:center;gap:6px;border:1px solid #ded6cb;background:#fff;padding:6px 9px;font-size:11px;cursor:pointer;color:#5e554c}
+.var i{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid #0002}
+.var.on{border-color:var(--olive);background:var(--olive-soft);color:var(--olive-dark)}
+.spacer{flex:1}
+.price-row{display:flex;justify-content:space-between;align-items:center;margin:0 14px;gap:8px}
+.price{font-size:15px}.price small{font-size:10px;color:var(--muted)}
+.add{border:0;background:var(--olive-soft);padding:9px 12px;font-size:11px;cursor:pointer;color:var(--olive-dark);transition:background .2s}
+.add:hover{background:var(--olive);color:#fff}.add:disabled{background:#eee;color:#aaa;cursor:not-allowed}
+.add.done{background:var(--olive);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px;font-size:14px;display:none}
+.note{text-align:center;font-size:11px;color:var(--muted);margin:0 0 40px}
+.story{background:var(--sand);padding:64px 28px;text-align:center}
+.story div{max-width:620px;margin:auto}.story h2{font:normal 34px Georgia,serif;margin:10px 0 18px}
+.story p{color:#5f564d;line-height:1.9;font-size:15px}.story .heart{color:var(--olive);font-size:20px}
+.footer{background:var(--olive-dark);color:#eceadd;padding:44px 20px 100px;text-align:center;font-size:13px;line-height:1.8}
+.footer img{height:120px;margin:0 auto 10px;filter:brightness(0) invert(.93)}
+.links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0}
+.links a{border:1px solid #c9cdb4;padding:10px 16px;font-size:12px;letter-spacing:.5px}.links a:hover{background:#eceadd;color:var(--olive-dark)}
+.footer small{display:block;color:#c9cdb4;font-size:11px;margin-top:10px}
+.cart{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--olive);color:#fff;border:0;padding:15px 19px;box-shadow:0 6px 20px #0003;cursor:pointer;font-size:13px;z-index:40}
+.cart b{background:#fff;color:var(--olive-dark);border-radius:50%;padding:3px 7px;margin-left:7px}
+.cart.bump{animation:bump .35s}@keyframes bump{50%{transform:scale(1.08)}}
+.modal{position:fixed;inset:0;background:#0006;display:none;align-items:center;justify-content:center;padding:20px;z-index:50}.modal.open{display:flex}
+.box{background:#fff;max-width:440px;width:100%;padding:26px;font-size:14px;max-height:90vh;overflow:auto}
+.box h3{font:normal 24px Georgia,serif;margin:0 0 16px}
+.line{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #eee}
+.line img{width:48px;height:48px;object-fit:cover}.line .n{font-size:13px}.line .p{font-size:12px;color:var(--muted)}
+.qty{display:flex;align-items:center;gap:6px}.qty button{width:26px;height:26px;border:1px solid #ddd;background:#fff;cursor:pointer}
+.total{display:flex;justify-content:space-between;font-size:16px;margin:16px 0 6px}
+.box .hint{font-size:11px;color:var(--muted);margin:0 0 14px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;background:var(--ink);color:#fff;padding:12px 18px;cursor:pointer;font-size:12px;letter-spacing:.5px}
+.btn.wa{background:#25a35a;flex:1}.btn.light{background:var(--sand);color:var(--ink)}
+.viewer{background:#fff;max-width:560px;width:100%;padding:16px;max-height:94vh;overflow:auto;position:relative}
+.viewer .big{width:100%;max-height:70vh;object-fit:contain;background:var(--cream)}
+.viewer .thumbs{display:flex;gap:8px;margin-top:10px}.viewer .thumbs img{width:64px;height:64px;object-fit:cover;cursor:pointer;opacity:.6;border:1px solid #ddd}.viewer .thumbs img.on{opacity:1;border-color:var(--olive)}
+.viewer .cap{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font:16px Georgia,serif}
+.viewer .x{position:absolute;top:22px;right:22px;width:34px;height:34px;border:0;border-radius:50%;background:#fffe;cursor:pointer;font-size:18px}
+@media(max-width:900px){.grid,.xmas-sec .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.banner{margin-top:28px;padding:0 14px}.header{padding:14px 20px;flex-direction:column;gap:10px}.brand img{height:84px}.header nav{gap:16px;font-size:12px}
+.hero{grid-template-columns:1fr;padding:0 16px 30px;gap:10px}.hero-copy{padding:18px 6px;text-align:center}.hero p{margin:auto}
+.mosaic{grid-template-rows:150px 150px;gap:8px;padding:8px;margin:10px 0 0}.hero h1{font-size:34px}.hero-logo{display:none}.brand img{height:100px}
+.cta.ghost{margin-left:4px}.finder{padding:24px 14px 0}.cover{margin:28px 0 0;padding:44px 22px 38px}.cover .logo{height:120px}.cover .rule:before,.cover .rule:after{width:50px}
+.section{padding:22px 14px 50px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.product h3{font-size:15px;margin:12px 10px 5px}.desc{margin:0 10px 8px}.variants{margin:0 10px 10px}.var{padding:5px 7px}
+.price-row{margin:0 10px;flex-direction:column;align-items:stretch}.add{width:100%}.cart{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+.strip ul{justify-content:center;font-size:11px}.xmas-sec .grid{gap:11px}.badge.lights{font-size:8px;padding:5px 7px;letter-spacing:.5px}.lightwrap{left:6px;bottom:6px}.filter{padding:9px 11px;font-size:11px}}
+</style>
+</head>
+<body>
+<div class="topbar">PEQUEÑOS DETALLES, GRANDES HISTORIAS · REGALOS CON ALMA</div>
+<header class="header"><a class="brand" href="#inicio" aria-label="Casa Raíz – inicio"><img src="8d6ab9d9ca.webp" alt="Casa Raíz · Regalos con alma"></a>
+<nav><a href="#navidad" class="xmas-link">Navidad</a><a href="#hogar">Hogar</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav></header>
+<main id="inicio">
+<section class="hero"><div class="hero-copy"><img class="hero-logo" src="8d6ab9d9ca.webp" alt="Casa Raíz · Regalos con alma"><div class="eyebrow">Regalos con alma</div><h1>Pequeños detalles,<br><em>grandes historias.</em></h1><p>Objetos elegidos con tiempo, dedicación e intención, para regalar en los momentos que importan o para darle calidez a tu hogar.</p><a class="cta" href="#navidad">VER LÍNEA NAVIDAD</a><a class="cta ghost" href="#hogar">REGALOS Y DECO</a></div>
+<div class="mosaic" id="mosaic" aria-hidden="true"></div></section>
+<div class="strip"><ul><li>Hecho con intención</li><li>Ideal para regalar</li><li>Pedidos por WhatsApp</li></ul></div>
+<div class="finder"><input id="search" class="search" placeholder="Buscar en todo el catálogo..." aria-label="Buscar productos"></div>
+
+<!-- ===== 1. LÍNEA NAVIDAD ===== -->
+<section class="banner" id="navidad"><img src="4d014d40ff.webp" alt="Navidad con alma · Casa Raíz. Pequeños detalles que llenan de magia tu hogar."></section>
+<section class="section xmas-sec"><div class="tools" id="tools-navidad"></div><div class="grid" id="grid-navidad"></div></section>
+
+<!-- ===== 2. REGALOS Y DECORACIÓN PARA EL HOGAR ===== -->
+<section class="cover home" id="hogar"><div class="eyebrow">Una selección para vos</div>
+<h2>REGALOS Y DECO PARA EL HOGAR</h2><p class="sub">Encontrá ese detalle que estabas buscando.</p><div class="rule">♥</div></section>
+<section class="section"><div class="tools" id="tools-hogar"></div><div class="grid" id="grid-hogar"></div></section>
+<p class="note">Los precios publicados pueden modificarse sin previo aviso.</p>
+
+<section class="story" id="nosotros"><div><div class="eyebrow">Nuestra historia</div><h2>Regalos hechos con alma</h2>
+<p>Casa Raíz nació del deseo de recordar que todavía existen regalos hechos con tiempo, con dedicación y con el alma.</p>
+<p>Creemos que los objetos pueden acompañar momentos importantes, pero son los detalles, el amor y la intención los que permanecen para siempre en la memoria de las personas.</p>
+<div class="heart">♥</div><p><em>Gracias por ser parte de esta historia.</em></p></div></section>
+</main>
+<footer class="footer" id="contacto"><img src="8d6ab9d9ca.webp" alt="Casa Raíz"><div>Seguinos en nuestras redes y descubrí más ideas para regalar.</div>
+<div class="links"><a href="https://www.instagram.com/casaraiz.regalos" target="_blank" rel="noopener">Instagram · @casaraiz.regalos</a><a href="https://www.facebook.com/share/1A1QcrB2vg/" target="_blank" rel="noopener">Facebook · Casa Raíz.Regalos</a><a href="https://wa.me/5492604000726" target="_blank" rel="noopener">WhatsApp · 260 400 0726</a></div>
+<div>San Rafael, Mendoza</div><small>Regalos elegidos con intención, para momentos que importan.</small></footer>
+
+<div class="modal" id="modal"><div class="box" id="box"></div></div>
+<div class="modal" id="viewer"><div class="viewer" id="vbox"></div></div>
+<button class="cart" id="cart">Mi pedido <b id="count">0</b></button>
+
+<script>
+/* ============================================================
+   CATÁLOGO — para agregar o modificar productos, editar estas listas.
+   sec: 'navidad' u 'hogar' · cat: una de las categorías de SECCIONES
+   img: clave de IMG (fotos incluidas en el archivo) o una URL / ruta "img/foto.jpg"
+   fotos: fotos extra (opcional) · stock:false = "Sin stock" · etiqueta: cartel sobre la foto
+   variantes: opciones a elegir (color, etc.), cada una con su foto
+   ============================================================ */
+const WHATSAPP = '5492604000726';
+const SECCIONES = {
+  navidad: ['Pesebres y deco con luz', 'Papás Noel y duendes', 'Velas y pinos decorativos', 'Adornos para el arbolito'],
+  hogar:   ['Canastos y organizadores', 'Figuras y palabras decorativas', 'Plantas, floreros y macetas', 'Aromatizadores y velas', 'Bandejas, portallaves y accesorios'],
+};
+const PRODUCTOS = [
+  // ---------- LÍNEA NAVIDAD ----------
+  // precio:null = se muestra "Consultar precio" · luces:'interior' o 'led' = cartel de luces
+  {id:'belen-lumi',     sec:'navidad', nombre:'Belén Lumi',      cat:'Pesebres y deco con luz', desc:'Medidas: 16 × 9 × 7 cm', precio:21000, img:'belen', luces:'led'},
+  {id:'pesebre-lumi',   sec:'navidad', nombre:'Pesebre Lumi',    cat:'Pesebres y deco con luz', desc:'Medidas: 16 × 14 × 7 cm', precio:21000, img:'pesebre', luces:'led'},
+  {id:'baseran-lumi',   sec:'navidad', nombre:'Baseran Lumi',    cat:'Pesebres y deco con luz', desc:'', precio:21000, img:'baseran', luces:'led'},
+  {id:'geo-lumi',       sec:'navidad', nombre:'Geo Lumi',        cat:'Pesebres y deco con luz', desc:'', precio:25000, img:'geo', luces:'led'},
+  {id:'torrepin-lumi',  sec:'navidad', nombre:'Torrepin Lumi',   cat:'Pesebres y deco con luz', desc:'Medidas: 35 × 14 × 7 cm', precio:25000, img:'torrepin', luces:'led'},
+  {id:'ranu-ind',       sec:'navidad', nombre:'Ranu Ind',        cat:'Pesebres y deco con luz', desc:'Medidas: 18 × 11 × 7 cm', precio:17500, img:'ranu', luces:'led'},
+  {id:'pino-magdalena', sec:'navidad', nombre:'Pino Magdalena',  cat:'Velas y pinos decorativos', desc:'Madera con estrellas caladas', precio:10000, img:'magdalena'},
+  {id:'noel-sentado',   sec:'navidad', nombre:'Papá Noel Sentado',     cat:'Papás Noel y duendes', desc:'', precio:25000, img:'noel_sentado', luces:'interior'},
+  {id:'noel-pie',       sec:'navidad', nombre:'Papá Noel de Pie',      cat:'Papás Noel y duendes', desc:'', precio:16500, img:'noel_pie', luces:'interior'},
+  {id:'noel-muneco',    sec:'navidad', nombre:'Muñeco Papá Noel',      cat:'Papás Noel y duendes', desc:'', precio:15200, img:'noel_muneco', luces:'interior'},
+  {id:'duende-gris',    sec:'navidad', nombre:'Duende Gris',           cat:'Papás Noel y duendes', desc:'Medida: 20 cm', precio:13200, img:'duende_gris', luces:'interior'},
+  {id:'duende-botones', sec:'navidad', nombre:'Duende Botones',        cat:'Papás Noel y duendes', desc:'Medida: 14 cm · Para colgar', precio:5000, img:'duende_bot'},
+  {id:'noel-bota',      sec:'navidad', nombre:'Papá Noel Bota Roja',   cat:'Papás Noel y duendes', desc:'Medida: 23 cm · Para colgar', precio:9500, img:'bota'},
+  {id:'noel-colgante',  sec:'navidad', nombre:'Papá Noel Colgante',    cat:'Papás Noel y duendes', desc:'Medida: 22 cm · Para colgar', precio:6500, img:'noel_colg'},
+  {id:'noel-estrellas', sec:'navidad', nombre:'Colgante Papá Noel con Estrellas', cat:'Papás Noel y duendes', desc:'Para colgar', precio:null, img:'noel_estrellas'},
+  {id:'bolsito-noel',   sec:'navidad', nombre:'Bolsito Papá Noel',     cat:'Papás Noel y duendes', desc:'Para colgar', precio:null, img:'bolsito'},
+  {id:'arbolito',       sec:'navidad', nombre:'Arbolito Navideño',     cat:'Velas y pinos decorativos', desc:'Medida: 19 cm · Base de madera', precio:7500,
+     variantes:[{nombre:'Verde', color:'#2f5b3b', img:'arb_verde'}, {nombre:'Dorado', color:'#c9a646', img:'arb_dorado'}]},
+  {id:'velas-lata',     sec:'navidad', nombre:'Vela Navideña en Lata', cat:'Velas y pinos decorativos', desc:'Elegí el diseño de la tapa', precio:8000, img:'velas',
+     variantes:[{nombre:'Año nuevo, sueños nuevos', color:'#4a2f2a'}, {nombre:'Pide un deseo', color:'#1f4a40'}, {nombre:'Fiestas mágicas', color:'#f0d9c4'}]},
+  {id:'bolas-12',       sec:'navidad', nombre:'Set de 12 Bolas',       cat:'Adornos para el arbolito', desc:'12 unidades · Caja casita', precio:10000, etiqueta:'Incluye packaging',
+     variantes:[{nombre:'Rojas', color:'#b5121b', img:'bolas_roja', fotos:['bolas_roja2']}, {nombre:'Plateadas', color:'#c9c9c9', img:'bolas_plat'}, {nombre:'Doradas', color:'#d4af37', img:'bolas_dor'}, {nombre:'Doradas y champagne', color:'linear-gradient(135deg,#d4af37 50%,#e8c9a8 50%)', img:'bolas_champ'}]},
+  {id:'bolas-6',        sec:'navidad', nombre:'Set de 6 Bolas Rojas y Blancas', cat:'Adornos para el arbolito', desc:'6 unidades', precio:10000, img:'set6', etiqueta:'Incluye packaging'},
+  // ---------- REGALOS Y DECO PARA EL HOGAR ----------
+  {id:'cesta-mini-cordon',  sec:'hogar', nombre:'Cesta Mini Cordón',          cat:'Canastos y organizadores',      desc:'Medida aprox.: 16 × 6 cm',    precio:7500,  img:'h6'},
+  {id:'cesto-tusor',        sec:'hogar', nombre:'Cesto Tusor Estampado',      cat:'Canastos y organizadores',      desc:'Medida aprox.: 15 × 14 cm',   precio:5800,  img:'h7'},
+  {id:'colgante-home-amor', sec:'hogar', nombre:'Colgante HOME / AMOR',       cat:'Figuras y palabras decorativas',desc:'Melamina',                    precio:8500,  img:'h1'},
+  {id:'palabra-home',       sec:'hogar', nombre:'Palabra Corpórea HOME',      cat:'Figuras y palabras decorativas',desc:'Melamina',                    precio:9500,  img:'h3'},
+  {id:'imanes',             sec:'hogar', nombre:'Imanes Decorativos',         cat:'Figuras y palabras decorativas',desc:'Melamina',                    precio:1000,  img:'h12', unidad:'c/u'},
+  {id:'aromatizadores',     sec:'hogar', nombre:'Aromatizadores de Ambiente', cat:'Aromatizadores y velas',        desc:'125 cc',                      precio:7000,  img:'h9'},
+  {id:'velita-soja',        sec:'hogar', nombre:'Velita de Soja en Frasco',   cat:'Aromatizadores y velas',        desc:'Cera de soja',                precio:2900,  img:'h5'},
+  {id:'vela-burbuja',       sec:'hogar', nombre:'Vela Burbuja',               cat:'Aromatizadores y velas',        desc:'Precio individual',           precio:3800,  img:'h4', stock:false},
+  {id:'jabones',            sec:'hogar', nombre:'Jabones Artesanales',        cat:'Aromatizadores y velas',        desc:'70 g',                        precio:4500,  img:'h8'},
+  {id:'bandeja-momento',    sec:'hogar', nombre:'Bandeja Momento',            cat:'Bandejas, portallaves y accesorios',         desc:'Melamina enchapada',          precio:8000,  img:'h11'},
+  {id:'contenedor-patagonia', sec:'hogar', nombre:'Contenedor Patagonia', cat:'Canastos y organizadores', desc:'20 cm de diámetro · 16 cm de alto', precio:10600, img:'contenedor'},
+  {id:'amor-perruno',  sec:'hogar', nombre:'Amor Perruno',  cat:'Figuras y palabras decorativas', desc:'Medidas: 10 × 18 × 1,8 cm', precio:12000, img:'perruno'},
+  {id:'perros-not',    sec:'hogar', nombre:'Perros Not',    cat:'Figuras y palabras decorativas', desc:'Medidas: 12 × 1,8 × 13 cm', precio:12000, img:'perros_not'},
+  {id:'amor-felino',   sec:'hogar', nombre:'Amor Felino',   cat:'Figuras y palabras decorativas', desc:'Medidas: 10 × 18 × 1,8 cm', precio:12000, img:'felino'},
+  {id:'cuadro-zoo',    sec:'hogar', nombre:'Cuadro Zoo',    cat:'Figuras y palabras decorativas', desc:'20 × 20 cm · MDF · Precio por unidad', precio:14000, img:'zoo',
+     variantes:[{nombre:'Elefante'}, {nombre:'Jirafa'}, {nombre:'Conejo'}]},
+  {id:'colgante-amelia', sec:'hogar', nombre:'Colgante Amelia', cat:'Figuras y palabras decorativas', desc:'Madera con cristal colgante · Varios diseños', precio:7300, img:'amelia'},
+  {id:'vela-boho',     sec:'hogar', nombre:'Vela de Soja Boho',  cat:'Aromatizadores y velas', desc:'250 cc · Con colgante de cerámica', precio:12500, img:'boho'},
+  {id:'vela-lidia',    sec:'hogar', nombre:'Vela de Soja Lidia', cat:'Aromatizadores y velas', desc:'Diámetro: 9 cm', precio:15000, img:'lidia'},
+  {id:'vela-olivia',   sec:'hogar', nombre:'Vela Olivia',        cat:'Aromatizadores y velas', desc:'Diámetro: 7 cm', precio:7500, img:'olivia'},
+  {id:'vela-genova',   sec:'hogar', nombre:'Vela Génova',        cat:'Aromatizadores y velas', desc:'Circular: 4,5 × 5,5 cm · Cuadrada: 5 × 5 cm', precio:8900, img:'genova',
+     variantes:[{nombre:'Circular'}, {nombre:'Cuadrada'}]},
+  {id:'difusor-puli',  sec:'hogar', nombre:'Difusor Puli',  cat:'Aromatizadores y velas', desc:'100 cc · Incluye varillas de bambú, flor de tela y flores secas', precio:9500, img:'puli'},
+  {id:'difusor-krabi', sec:'hogar', nombre:'Difusor Krabi', cat:'Aromatizadores y velas', desc:'100 cc · Incluye varillas de bambú, flor de tela y flores secas', precio:9500, img:'krabi'},
+  {id:'portasahumerio', sec:'hogar', nombre:'Portasahumerio Circular de Cerámica', cat:'Aromatizadores y velas', desc:'Cerámica', precio:4800, img:'sahumerio'},
+  {id:'bandeja-ginko', sec:'hogar', nombre:'Bandeja Ginko', cat:'Bandejas, portallaves y accesorios', desc:'Medida: 30 × 15 cm · Melamina enchapada', precio:8000, img:'ginko'},
+  {id:'bandeja-amor',  sec:'hogar', nombre:'Bandeja Amor',  cat:'Bandejas, portallaves y accesorios', desc:'Medida: 31 × 12 cm · Melamina enchapada', precio:8000, img:'bamor'},
+  {id:'portavela',     sec:'hogar', nombre:'Portavela',     cat:'Bandejas, portallaves y accesorios', desc:'Medida: 11 × 8 cm · Melamina enchapada · Diferentes motivos', precio:6100, img:'portavela'},
+  {id:'perchero-orbital', sec:'hogar', nombre:'Perchero Orbital', cat:'Bandejas, portallaves y accesorios', desc:'', precio:19800, img:'orbital'},
+  {id:'perchero-baston',  sec:'hogar', nombre:'Perchero Bastón',  cat:'Bandejas, portallaves y accesorios', desc:'', precio:19800, img:'baston'},
+  {id:'siri-recto',    sec:'hogar', nombre:'Siri Recto',    cat:'Bandejas, portallaves y accesorios', desc:'Portallaves con estante', precio:16000, img:'siri'},
+  {id:'matero-patagonia', sec:'hogar', nombre:'Matero Patagonia', cat:'Bandejas, portallaves y accesorios', desc:'Medida: 45 × 35 cm', precio:7500, img:'matero'},
+  {id:'canasto-circ-alg', sec:'hogar', nombre:'Canasto Organizador Circular', cat:'Canastos y organizadores', desc:'Algodón y fibra natural', precio:32700,
+     variantes:[{nombre:'31 × 19 cm', img:'circ_31', precio:32700}, {nombre:'28 × 17 cm', img:'circ_28', precio:29500}, {nombre:'24 × 15 cm', img:'circ_24', precio:28200}]},
+  {id:'canasto-alg', sec:'hogar', nombre:'Canasto Organizador', cat:'Canastos y organizadores', desc:'Algodón y fibra natural', precio:30500,
+     variantes:[{nombre:'39 × 30 × 18 cm', img:'oval_39', precio:30500}, {nombre:'35 × 27 × 14 cm', img:'oval_35', precio:27300}, {nombre:'30 × 24 × 14 cm', img:'oval_30', precio:24500}]},
+  {id:'canasto-red-fibra', sec:'hogar', nombre:'Canasto Organizador Redondo', cat:'Canastos y organizadores', desc:'Fibra natural', precio:26000, img:'canasto_red1',
+     variantes:[{nombre:'28 × 18 cm', img:'canasto_red1', precio:26000}, {nombre:'23 × 15 cm', img:'canasto_red2', precio:24200}, {nombre:'21 × 11 cm', img:'canasto_red3', precio:20500}]},
+  {id:'plantero', sec:'hogar', nombre:'Plantero', cat:'Plantas, floreros y macetas', desc:'Fibra natural', precio:19800, img:'plantero_junco',
+     variantes:[{nombre:'21 cm de diámetro', desc:'20 cm de alto · 21 cm de diámetro', precio:19800}, {nombre:'24 cm de diámetro', desc:'22 cm de alto · 24 cm de diámetro', precio:25000}]},
+  {id:'violetero', sec:'hogar', nombre:'Violetero de Vidrio', cat:'Plantas, floreros y macetas', desc:'', precio:9300, img:'violetero_angosta',
+     variantes:[{nombre:'Boca angosta', img:'violetero_angosta', desc:'Medida: 17 × 3 cm', precio:9300}, {nombre:'Boca rectangular', img:'violetero_rect', desc:'Medida: 15 × 2,5 cm', precio:8500}]},
+  {id:'planta-artificial', sec:'hogar', nombre:'Planta Artificial con Maceta Gris', cat:'Plantas, floreros y macetas', desc:'', precio:15300,
+     variantes:[{nombre:'Eucalipto', desc:'Altura: 29 cm', img:'planta_euc'}, {nombre:'Hojas variegadas', desc:'Altura: 31 cm', img:'planta_var'}]},
+  {id:'llamador-angeles', sec:'hogar', nombre:'Llamador de Ángeles', cat:'Figuras y palabras decorativas', desc:'Metal y madera · 55 cm', precio:14000, img:'llamador'},
+  {id:'familia-4',   sec:'hogar', nombre:'Familia x 4',     cat:'Figuras y palabras decorativas', desc:'Medidas: 19 × 12 × 1,8 cm', precio:12000, img:'familia4'},
+  {id:'familia-3',   sec:'hogar', nombre:'Familia x 3',     cat:'Figuras y palabras decorativas', desc:'Medidas: 25 × 12 × 1,8 cm', precio:12000, img:'familia3'},
+  {id:'sagrada-familia', sec:'hogar', nombre:'Sagrada Familia', cat:'Figuras y palabras decorativas', desc:'Medidas: 12 × 19 × 1,8 cm', precio:12500, img:'sagrada'},
+  {id:'san-valentin', sec:'hogar', nombre:'San Valentín',   cat:'Figuras y palabras decorativas', desc:'Medidas: 14 × 1,8 × 13 cm', precio:11300, img:'sanvalentin'},
+  {id:'moto-mujer',  sec:'hogar', nombre:'Moto Mujer',      cat:'Figuras y palabras decorativas', desc:'Medidas: 14 × 18 × 1,8 cm', precio:11300, img:'moto'},
+  {id:'bici-mujer',  sec:'hogar', nombre:'Bici Mujer',      cat:'Figuras y palabras decorativas', desc:'Medidas: 14 × 15 × 1,8 cm', precio:11300, img:'bici'},
+  {id:'portallaves-redo', sec:'hogar', nombre:'Portallaves Redo', cat:'Bandejas, portallaves y accesorios', desc:'Medidas: 24 × 12 × 1,8 cm · Con estante', precio:17500, img:'redo'},
+  {id:'palabra-smile',   sec:'hogar', nombre:'Palabra Smile',   cat:'Figuras y palabras decorativas', desc:'Medidas: 29 × 8 × 1,8 cm', precio:9500, img:'smile'},
+  {id:'palabra-familia', sec:'hogar', nombre:'Palabra Familia', cat:'Figuras y palabras decorativas', desc:'Medidas: 15 × 8 × 1,8 cm', precio:9500, img:'familia_pal'},
+  {id:'palabra-amor',    sec:'hogar', nombre:'Palabra Amor',    cat:'Figuras y palabras decorativas', desc:'Medidas: 28 × 9 × 1,8 cm', precio:9500, img:'amor_pal'},
+  {id:'papa-mama-bebe',  sec:'hogar', nombre:'Papá o Mamá y Bebé', cat:'Figuras y palabras decorativas', desc:'Medidas: 11 × 12 × 1,8 cm', precio:11300, img:'papa_bebe',
+     variantes:[{nombre:'Papá y bebé', img:'papa_bebe'}, {nombre:'Mamá y bebé', img:'mama_bebe'}]},
+  {id:'bandeja-minka',   sec:'hogar', nombre:'Bandeja Minka',   cat:'Bandejas, portallaves y accesorios', desc:'', precio:8000, img:'minka',
+     variantes:[{nombre:'Chica', desc:'Medida: 18 × 10 cm', precio:8000}, {nombre:'Grande', desc:'Medida: 23 × 11,5 cm', precio:10300}]},
+  {id:'bandeja-monstera', sec:'hogar', nombre:'Bandeja Monstera', cat:'Bandejas, portallaves y accesorios', desc:'Medidas: 27 × 28 × 5,5 cm', precio:9500, img:'monstera'},
+  {id:'mate-bombilla',      sec:'hogar', nombre:'Mate + Bombilla',            cat:'Bandejas, portallaves y accesorios',         desc:'Mate de madera con bombilla', precio:10500, img:'h2'},
+  {id:'posavasos-garden', sec:'hogar', nombre:'Posavasos Garden', cat:'Bandejas, portallaves y accesorios', desc:'Varios motivos', precio:3400, img:'posavasos', unidad:'c/u'},
+  {id:'flores-difusoras', sec:'hogar', nombre:'Flores Difusoras', cat:'Aromatizadores y velas', desc:'Flor de tela con cordón', precio:3000, img:'flores_difusoras'},
+];
+const MOSAICO = [['hero_baseran','center 40%'], ['noel_sentado','center 30%'], ['hero_belen','center 62%']]; // fotos del bloque principal (la primera va grande) y encuadre
+
+const IMG = {h1:"a9e4e7ca93.webp",
+h2:"cd42c2c816.webp",
+h3:"f580f90eb0.webp",
+h4:"012e5e6c36.webp",
+h5:"a6506d575e.webp",
+h6:"395715f78e.webp",
+h7:"076ad8476e.webp",
+h8:"fcac2413c2.webp",
+h9:"6cb641a1ca.webp",
+h10:"6142d5df55.webp",
+h11:"8297d8523e.webp",
+h12:"d57e20d23f.webp",
+set6:"2566b6b5b4.webp",
+arb_dorado:"69abdbebe2.webp",
+arb_verde:"c0cfdb10bc.webp",
+velas:"1a4d58efad.webp",
+noel_estrellas:"ef68c2aa55.webp",
+bolsito:"0e2a3cb18d.webp",
+bolas_champ:"ea465c9723.webp",
+bolas_roja2:"d2c766af36.webp",
+bolas_plat:"45881a8eb9.webp",
+bolas_roja:"004b0c0495.webp",
+bolas_dor:"38f29da7a8.webp",
+noel_colg:"57807c3eae.webp",
+duende_bot:"6d5bac5937.webp",
+bota:"af7f8555eb.webp",
+duende_gris:"fdca7709fd.webp",
+noel_sentado:"7d09d79455.webp",
+noel_pie:"1937303a05.webp",
+noel_muneco:"c87e814135.webp",
+baseran:"7e3823a2a1.webp",
+magdalena:"d84d3f190c.webp",
+geo:"8982054153.webp",
+torrepin:"b3e554126c.webp",
+belen:"072c8483af.webp",
+ranu:"273c5b7d05.webp",
+pesebre:"d57798b2bd.webp",
+felino:"ba6ab991d0.webp",
+perros_not:"55fed46514.webp",
+perruno:"ba412d999f.webp",
+sahumerio:"c39cdcc18a.webp",
+orbital:"f143852ab2.webp",
+baston:"a6d827d284.webp",
+siri:"783fd9efd2.webp",
+ginko:"e8e2e8322f.webp",
+bamor:"246dba7cb0.webp",
+portavela:"d882d70ac1.webp",
+matero:"e269bca2c1.webp",
+contenedor:"4e301d577c.webp",
+zoo:"6de50e834f.webp",
+amelia:"ab5df96db5.webp",
+boho:"bb8666c693.webp",
+lidia:"fb8e3a2e7c.webp",
+olivia:"10fc2a1dc8.webp",
+genova:"4f5b85c116.webp",
+puli:"db83e2797f.webp",
+krabi:"1c94a714f3.webp",
+redo:"383541e4ea.webp",
+familia4:"a97b82646e.webp",
+sagrada:"0e2ca17dda.webp",
+familia3:"e3037e70e7.webp",
+moto:"06c9356bf6.webp",
+bici:"e0ceea78a9.webp",
+sanvalentin:"1202a96f9c.webp",
+llamador:"30ecc73263.webp",
+planta_euc:"369e282302.webp",
+planta_var:"811b5f8675.webp",
+circ_31:"840f1ebb4e.webp",
+circ_28:"f6b5dcfdb8.webp",
+circ_24:"1f3db44c8e.webp",
+oval_39:"5d076f2096.webp",
+oval_35:"7bc1ac5101.webp",
+oval_30:"49181dc834.webp",
+minka:"b9fccd511f.webp",
+smile:"fa3b14d2cf.webp",
+familia_pal:"f6a09e4373.webp",
+amor_pal:"3d38cfbe0e.webp",
+papa_bebe:"0c0eea4413.webp",
+monstera:"89e834828a.webp",
+hero_baseran:"56d5eecc82.webp",
+hero_belen:"1bfa18d6b0.webp",
+mama_bebe:"f75a4e4be2.webp",
+canasto_red1:"0e16d48cfc.webp",
+canasto_red2:"567201f281.webp",
+canasto_red3:"3c6e2053f2.webp",
+plantero_junco:"c1acff4f08.webp",
+violetero_angosta:"6f64956bbb.webp",
+violetero_rect:"7658bea9de.webp",
+posavasos:"a937982302.webp",
+flores_difusoras:"699fe6e5f4.webp"};
+
+const $ = s => document.querySelector(s);
+const fmt = n => '$' + n.toLocaleString('es-AR');
+const pic = k => IMG[k] || k;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const sel = {};                      // variante elegida por producto
+const cat = {navidad:'Todos', hogar:'Todos'};
+let cart = {};                       // clave: id o id|variante
+const find = id => PRODUCTOS.find(p => p.id === id);
+const variant = p => p.variantes ? p.variantes[sel[p.id] || 0] : null;
+const photos = p => { const v = variant(p); return v && v.img ? [v.img, ...(v.fotos || [])] : [p.img, ...(p.fotos || [])]; };
+const LUCES = {interior:'¡Con luces en su interior!', led:'¡Con tira de luces LED!'};
+const prc = (p, v = variant(p)) => v && v.precio !== undefined ? v.precio : p.precio;
+const dsc = p => { const v = variant(p); return (v && v.desc) || p.desc || ''; };
+const descHTML = p => esc(dsc(p)) + (p.luces ? `<span class="lt">${LUCES[p.luces]}</span>` : '');
+const precioTxt = p => prc(p) == null ? '<span class="price ask">Consultar precio</span>' : `<span class="price">${fmt(prc(p))}${p.unidad ? ` <small>${esc(p.unidad)}</small>` : ''}</span>`;
+
+$('#mosaic').innerHTML = MOSAICO.map(([k, pos]) => `<img src="${pic(k)}" style="object-position:${pos}" alt="">`).join('');
+
+Object.keys(SECCIONES).forEach(sec => {
+  const prods = PRODUCTOS.filter(p => p.sec === sec);
+  const cats = SECCIONES[sec].filter(c => prods.some(p => p.cat === c));   // solo categorías con productos
+  if ($('#tags-' + sec)) $('#tags-' + sec).textContent = cats.join('  ·  ');
+  ['Todos', ...cats].forEach(c => {
+    const b = document.createElement('button'); b.className = 'filter' + (c === 'Todos' ? ' active' : ''); b.textContent = c;
+    b.onclick = () => { b.parentNode.querySelectorAll('.filter').forEach(x => x.classList.remove('active')); b.classList.add('active'); cat[sec] = c; filter(); };
+    $('#tools-' + sec).appendChild(b);
+  });
+  $('#grid-' + sec).innerHTML = prods.map(card).join('') + `<p class="empty">No encontramos productos con esa búsqueda.</p>`;
+});
+
+function card(p) {
+  const out = p.stock === false, v = variant(p), n = photos(p).length;
+  const b = [];
+  if (out) b.push('<span class="badge out">Sin stock</span>');
+  if (p.etiqueta) b.push(`<span class="badge${p.sec === 'navidad' ? ' gold' : ''}">${esc(p.etiqueta)}</span>`);
+  const badge = (b.length ? `<div class="badges">${b.join('')}</div>` : '') + (p.luces ? `<div class="lightwrap"><span class="badge lights">✦ ${LUCES[p.luces]}</span></div>` : '');
+  const vars = p.variantes ? `<div class="variants">${p.variantes.map((x, i) => `<button class="var${i === 0 ? ' on' : ''}" data-i="${i}">${x.color ? `<i style="background:${x.color}"></i>` : ''}${esc(x.nombre)}</button>`).join('')}</div>` : '';
+  return `<article class="product${out ? ' soldout' : ''}" data-id="${p.id}">
+    <div class="photo"><img src="${pic(photos(p)[0])}" alt="${esc(p.nombre)}" loading="lazy">${badge}<span class="more"${n > 1 ? '' : ' hidden'}>+${n - 1} foto</span></div>
+    <h3>${esc(p.nombre)}</h3><p class="desc">${descHTML(p)}</p>${vars}<div class="spacer"></div>
+    <div class="price-row">${precioTxt(p)}
+    <button class="add" ${out ? 'disabled' : ''}>${out ? 'Sin stock' : 'Agregar'}</button></div></article>`;
+}
+
+document.querySelectorAll('.product').forEach(el => {
+  const p = find(el.dataset.id), img = el.querySelector('.photo img'), more = el.querySelector('.more');
+  el.querySelectorAll('.var').forEach(b => b.onclick = () => {
+    el.querySelectorAll('.var').forEach(x => x.classList.remove('on')); b.classList.add('on'); sel[p.id] = +b.dataset.i;
+    img.style.opacity = 0; setTimeout(() => { img.src = pic(photos(p)[0]); img.style.opacity = 1; }, 150);
+    const n = photos(p).length; more.hidden = n < 2; more.textContent = `+${n - 1} foto`;
+    el.querySelector('.desc').innerHTML = descHTML(p);
+    el.querySelector('.price-row > span').outerHTML = precioTxt(p);
+  });
+  el.querySelector('.photo').onclick = () => openViewer(p);
+  const btn = el.querySelector('.add');
+  btn.onclick = () => {
+    const v = variant(p), key = v ? `${p.id}|${v.nombre}` : p.id; cart[key] = (cart[key] || 0) + 1; update();
+    btn.textContent = '✓ Agregado'; btn.classList.add('done');
+    setTimeout(() => { btn.textContent = 'Agregar'; btn.classList.remove('done'); }, 1100);
+    const c = $('#cart'); c.classList.remove('bump'); void c.offsetWidth; c.classList.add('bump');
+  };
+});
+
+function filter() {
+  const q = norm($('#search').value);
+  Object.keys(SECCIONES).forEach(sec => {
+    let n = 0;
+    document.querySelectorAll(`#grid-${sec} .product`).forEach(el => {
+      const p = find(el.dataset.id);
+      const txt = norm([p.nombre, p.desc, p.cat, p.luces ? 'luces luz ilumina led ' + LUCES[p.luces] : '', ...(p.variantes || []).map(v => v.nombre + ' ' + (v.desc || ''))].join(' '));
+      const ok = (cat[sec] === 'Todos' || p.cat === cat[sec]) && txt.includes(q);
+      el.style.display = ok ? '' : 'none'; if (ok) n++;
+    });
+    $(`#grid-${sec} .empty`).style.display = n ? 'none' : 'block';
+  });
+}
+$('#search').addEventListener('input', filter);
+
+function openViewer(p) {
+  const list = photos(p); let i = 0;
+  const draw = () => { $('#vbox').innerHTML = `<button class="x" onclick="closeAll()" aria-label="Cerrar">×</button><img class="big" src="${pic(list[i])}" alt="${esc(p.nombre)}">
+    ${list.length > 1 ? `<div class="thumbs">${list.map((k, j) => `<img src="${pic(k)}" class="${j === i ? 'on' : ''}" data-j="${j}" alt="">`).join('')}</div>` : ''}
+    <div class="cap"><span>${esc(p.nombre)}${variant(p) ? ' · ' + esc(variant(p).nombre) : ''}</span><span>${prc(p) == null ? 'Consultar precio' : fmt(prc(p))}</span></div>`;
+    $('#vbox').querySelectorAll('.thumbs img').forEach(t => t.onclick = () => { i = +t.dataset.j; draw(); }); };
+  draw(); $('#viewer').classList.add('open');
+}
+
+const items = () => Object.entries(cart).filter(([, q]) => q > 0).map(([key, q]) => {
+  const [id, vn] = key.split('|'), p = find(id), v = vn ? p.variantes.find(x => x.nombre === vn) : null;
+  return { key, qty: q, precio: prc(p, v), unidad: p.unidad, nombre: p.nombre + (v ? ` (${v.nombre})` : ''), img: (v && v.img) || p.img };
+});
+const total = () => items().reduce((s, x) => s + (x.precio || 0) * x.qty, 0);
+const pend = () => items().some(x => x.precio == null);
+const lineP = x => x.precio == null ? 'Precio a confirmar' : fmt(x.precio * x.qty);
+function update() { $('#count').textContent = items().reduce((s, x) => s + x.qty, 0); if ($('#modal').classList.contains('open')) renderCart(); }
+
+function renderCart() {
+  const list = items();
+  if (!list.length) { $('#box').innerHTML = '<h3>Mi pedido</h3><p>Todavía no agregaste productos.</p><div class="actions"><button class="btn" onclick="closeAll()">Ver productos</button></div>'; return; }
+  $('#box').innerHTML = '<h3>Mi pedido</h3>' + list.map(x => `<div class="line"><img src="${pic(x.img)}" alt=""><div><div class="n">${esc(x.nombre)}</div><div class="p">${x.precio == null ? 'Precio a confirmar' : fmt(x.precio) + (x.unidad ? ' ' + x.unidad : '')}</div></div>
+    <div class="qty"><button onclick="chg('${x.key}',-1)" aria-label="Quitar uno">−</button><span>${x.qty}</span><button onclick="chg('${x.key}',1)" aria-label="Agregar uno">+</button></div></div>`).join('') +
+    `<div class="total"><span>Total${pend() ? ' parcial' : ''}</span><strong>${fmt(total())}</strong></div><p class="hint">${pend() ? 'Algunos productos tienen precio a confirmar. ' : ''}Al enviar, se abre WhatsApp con tu pedido listo para que nos confirmes disponibilidad.</p>
+    <div class="actions"><button class="btn light" onclick="closeAll()">Seguir viendo</button><button class="btn wa" onclick="sendWA()">Enviar pedido por WhatsApp</button></div>`;
+}
+function chg(key, d) { cart[key] = Math.max(0, (cart[key] || 0) + d); update(); }
+function closeAll() { document.querySelectorAll('.modal').forEach(m => m.classList.remove('open')); }
+function sendWA() {
+  const msg = '¡Hola Casa Raíz! Quiero consultar por este pedido:\n\n' + items().map(x => `• ${x.qty} x ${x.nombre} — ${lineP(x)}`).join('\n') + `\n\nTotal${pend() ? ' parcial (sin los productos a confirmar)' : ''}: ${fmt(total())}\n\n¿Me confirman disponibilidad${pend() ? ' y precios' : ''}?`;
+  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
+}
+$('#cart').addEventListener('click', () => { renderCart(); $('#modal').classList.add('open'); });
+document.querySelectorAll('.modal').forEach(m => m.addEventListener('click', e => { if (e.target === m) closeAll(); }));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
+</script>
+</body></html>
