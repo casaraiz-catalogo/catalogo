@@ -119,6 +119,38 @@ nav a.xmas-link{color:var(--olive-dark)}nav a.xmas-link:before{content:"✦ ";co
 .product h3{font-size:15px;margin:12px 10px 5px}.desc{margin:0 10px 8px}.variants{margin:0 10px 10px}.var{padding:5px 7px}
 .price-row{margin:0 10px;flex-direction:column;align-items:stretch}.add{width:100%}.cart{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}
 .strip ul{justify-content:center;font-size:11px}.xmas-sec .grid{gap:11px}.badge.lights{font-size:8px;padding:5px 7px;letter-spacing:.5px}.lightwrap{left:6px;bottom:6px}.filter{padding:9px 11px;font-size:11px}}
+
+/* ===== PROMO NAVIDAD ===== */
+body.promo-on nav a.xmas-link:after{content:"-15%";margin-left:7px;background:#b3232b;color:#fff;font-size:9px;font-weight:bold;letter-spacing:.5px;padding:3px 6px;border-radius:9px;vertical-align:1px}
+.topbar.promo-top{background:linear-gradient(90deg,#8f1b21,#b3232b,#8f1b21);color:#fff;font-weight:bold}
+.bwrap{position:relative;container-type:inline-size}
+.seal{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;aspect-ratio:1;color:#fff;font-family:Georgia,serif;filter:drop-shadow(0 6px 10px #0005);animation:pulse 2.6s ease-in-out infinite;z-index:2}
+.seal:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 35% 30%,#e0353d 0%,#b3232b 55%,#7d141a 100%);clip-path:polygon(50.0% 0.0%,55.6% 7.4%,62.9% 1.7%,66.5% 10.3%,75.0% 6.7%,76.2% 15.9%,85.4% 14.6%,84.1% 23.8%,93.3% 25.0%,89.7% 33.5%,98.3% 37.1%,92.6% 44.4%,100.0% 50.0%,92.6% 55.6%,98.3% 62.9%,89.7% 66.5%,93.3% 75.0%,84.1% 76.2%,85.4% 85.4%,76.2% 84.1%,75.0% 93.3%,66.5% 89.7%,62.9% 98.3%,55.6% 92.6%,50.0% 100.0%,44.4% 92.6%,37.1% 98.3%,33.5% 89.7%,25.0% 93.3%,23.8% 84.1%,14.6% 85.4%,15.9% 76.2%,6.7% 75.0%,10.3% 66.5%,1.7% 62.9%,7.4% 55.6%,0.0% 50.0%,7.4% 44.4%,1.7% 37.1%,10.3% 33.5%,6.7% 25.0%,15.9% 23.8%,14.6% 14.6%,23.8% 15.9%,25.0% 6.7%,33.5% 10.3%,37.1% 1.7%,44.4% 7.4%);z-index:-1}
+.seal:after{content:"";position:absolute;inset:9%;border:1.5px dashed #f6dfa0;border-radius:50%;z-index:-1}
+.seal small{font:bold 1.05cqw/1 Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#f6dfa0}
+.seal b{font-size:4.6cqw;line-height:1;margin:.3cqw 0}
+.seal em{font:bold 1.9cqw/1 Arial,sans-serif;letter-spacing:.18em;font-style:normal}
+.banner .seal{width:15cqw;right:2.2cqw;top:19cqw;transform:rotate(10deg)}
+.hero-seal{width:30cqw;right:-4cqw;top:-5cqw;transform:rotate(12deg)}
+.hero-seal small{font-size:2.3cqw}.hero-seal b{font-size:10cqw;margin:.6cqw 0}.hero-seal em{font-size:4.2cqw}
+@keyframes pulse{50%{filter:drop-shadow(0 6px 10px #0005) brightness(1.08)}}
+@media(prefers-reduced-motion:reduce){.seal{animation:none}}
+.mosaic{position:relative;container-type:inline-size}
+.promo-strip{max-width:1180px;margin:14px auto 0;padding:0 28px}
+.promo-in{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 18px;padding:16px 22px;color:#fff;background:linear-gradient(100deg,#7d141a 0%,#b3232b 45%,#8f1b21 100%);border:1px solid #e3c887;box-shadow:0 8px 22px #7d141a33}
+.promo-in:before{content:"";position:absolute;top:0;bottom:0;width:60px;left:-80px;background:linear-gradient(100deg,transparent,#ffffff40,transparent);transform:skewX(-20deg);animation:shine 4s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-80px}100%{left:110%}}
+.promo-in .tag{font:bold 11px Arial,sans-serif;letter-spacing:2px;color:#f6dfa0}
+.promo-in .big{font:bold clamp(30px,5vw,46px)/1 Georgia,serif;color:#fff;text-shadow:0 2px 0 #7d141a}
+.promo-in .txt{font:italic clamp(15px,2.4vw,20px) Georgia,serif;text-align:center}
+.promo-in .fine{flex-basis:100%;text-align:center;font:11px Arial,sans-serif;letter-spacing:.6px;color:#f3d9d9}
+.price .old{display:block;font-size:12px;color:#9a9188;text-decoration:line-through;font-weight:normal}
+.price .now{color:#b3232b;font-weight:bold;font-size:17px}
+.price .now small{color:var(--muted);font-weight:normal}
+.badge.promo{background:linear-gradient(135deg,#c9303a,#8f1b21);color:#fff;font-weight:bold;letter-spacing:1.2px;box-shadow:0 3px 8px #8f1b2144}
+.total .save,.line .p .save{color:#b3232b;font-weight:bold}
+.savebox{background:#fbeaea;color:#8f1b21;padding:9px 12px;font-size:13px;margin:10px 0 0;text-align:center}
+@media(max-width:760px){.promo-strip{padding:0 14px}.promo-in{padding:14px 12px}.banner .seal{right:1.5cqw;top:15cqw;width:19cqw}.seal small{font-size:1.5cqw}.seal b{font-size:6.2cqw}.seal em{font-size:2.5cqw}.hero-seal{width:34cqw;right:-.5cqw;top:-6cqw}.hero-seal small{font-size:2.8cqw}.hero-seal b{font-size:11.5cqw}.hero-seal em{font-size:4.6cqw}.price .now{font-size:16px}}
 </style>
 </head>
 <body>
@@ -132,7 +164,8 @@ nav a.xmas-link{color:var(--olive-dark)}nav a.xmas-link:before{content:"✦ ";co
 <div class="finder"><input id="search" class="search" placeholder="Buscar en todo el catálogo..." aria-label="Buscar productos"></div>
 
 <!-- ===== 1. LÍNEA NAVIDAD ===== -->
-<section class="banner" id="navidad"><img src="4d014d40ff.webp" alt="Navidad con alma · Casa Raíz. Pequeños detalles que llenan de magia tu hogar."></section>
+<section class="banner" id="navidad"><div class="bwrap"><img src="4d014d40ff.webp" alt="Navidad con alma · Casa Raíz. Pequeños detalles que llenan de magia tu hogar."><div class="seal" id="seal-banner" hidden></div></div></section>
+<div class="promo-strip" id="promo" hidden></div>
 <section class="section xmas-sec"><div class="tools" id="tools-navidad"></div><div class="grid" id="grid-navidad"></div></section>
 
 <!-- ===== 2. REGALOS Y DECORACIÓN PARA EL HOGAR ===== -->
@@ -163,6 +196,8 @@ nav a.xmas-link{color:var(--olive-dark)}nav a.xmas-link:before{content:"✦ ";co
    variantes: opciones a elegir (color, etc.), cada una con su foto
    ============================================================ */
 const WHATSAPP = '5492604000726';
+/* PROMO: activa:false la apaga · hasta:'2026-12-24' (opcional) la apaga sola ese día · descuento: % sobre todos los productos de seccion */
+const PROMO = {activa:true, seccion:'navidad', descuento:15, hasta:'', texto:'en toda la línea Navidad'};
 const SECCIONES = {
   navidad: ['Pesebres y deco con luz', 'Papás Noel y duendes', 'Velas y pinos decorativos', 'Adornos para el arbolito'],
   hogar:   ['Canastos y organizadores', 'Figuras y palabras decorativas', 'Plantas, floreros y macetas', 'Aromatizadores y velas', 'Bandejas, portallaves y accesorios'],
@@ -363,12 +398,26 @@ const find = id => PRODUCTOS.find(p => p.id === id);
 const variant = p => p.variantes ? p.variantes[sel[p.id] || 0] : null;
 const photos = p => { const v = variant(p); return v && v.img ? [v.img, ...(v.fotos || [])] : [p.img, ...(p.fotos || [])]; };
 const LUCES = {interior:'¡Con luces en su interior!', led:'¡Con tira de luces LED!'};
-const prc = (p, v = variant(p)) => v && v.precio !== undefined ? v.precio : p.precio;
+const promoVigente = PROMO.activa && (!PROMO.hasta || new Date() <= new Date(PROMO.hasta + 'T23:59:59'));
+const promoOn = p => promoVigente && p.sec === PROMO.seccion && !p.sinPromo;
+const base = (p, v = variant(p)) => v && v.precio !== undefined ? v.precio : p.precio;
+const prc = (p, v = variant(p)) => { const b = base(p, v); return b != null && promoOn(p) ? Math.round(b * (100 - PROMO.descuento) / 100) : b; };
+const hastaTxt = PROMO.hasta ? new Date(PROMO.hasta + 'T12:00:00').toLocaleDateString('es-AR', {day:'numeric', month:'long'}) : '';
 const dsc = p => { const v = variant(p); return (v && v.desc) || p.desc || ''; };
 const descHTML = p => esc(dsc(p)) + (p.luces ? `<span class="lt">${LUCES[p.luces]}</span>` : '');
-const precioTxt = p => prc(p) == null ? '<span class="price ask">Consultar precio</span>' : `<span class="price">${fmt(prc(p))}${p.unidad ? ` <small>${esc(p.unidad)}</small>` : ''}</span>`;
+const precioTxt = p => prc(p) == null ? '<span class="price ask">Consultar precio</span>' : `<span class="price">${promoOn(p) ? `<s class="old">${fmt(base(p))}</s><span class="now">${fmt(prc(p))}${p.unidad ? ` <small>${esc(p.unidad)}</small>` : ''}</span>` : `${fmt(prc(p))}${p.unidad ? ` <small>${esc(p.unidad)}</small>` : ''}`}</span>`;
 
 $('#mosaic').innerHTML = MOSAICO.map(([k, pos]) => `<img src="${pic(k)}" style="object-position:${pos}" alt="">`).join('');
+
+if (promoVigente) {
+  const d = PROMO.descuento, sello = `<small>Navidad</small><b>${d}%</b><em>OFF</em>`;
+  document.body.classList.add('promo-on');
+  const tb = document.querySelector('.topbar'); tb.classList.add('promo-top'); tb.textContent = `🎄 NAVIDAD CON ${d}% OFF · ${PROMO.texto.toUpperCase()} · PEDÍ POR WHATSAPP`;
+  const sb = $('#seal-banner'); sb.innerHTML = sello; sb.hidden = false;
+  $('#mosaic').insertAdjacentHTML('beforeend', `<div class="seal hero-seal">${sello}</div>`);
+  $('#promo').innerHTML = `<div class="promo-in"><span class="tag">✦ PROMO NAVIDEÑA ✦</span><span class="big">${d}% OFF</span><span class="txt">${esc(PROMO.texto)}</span><span class="fine">Los precios ya tienen el descuento aplicado${hastaTxt ? ' · Válido hasta el ' + hastaTxt : ' · Por tiempo limitado'} · Sujeto a disponibilidad</span></div>`;
+  $('#promo').hidden = false;
+}
 
 Object.keys(SECCIONES).forEach(sec => {
   const prods = PRODUCTOS.filter(p => p.sec === sec);
@@ -385,6 +434,7 @@ Object.keys(SECCIONES).forEach(sec => {
 function card(p) {
   const out = p.stock === false, v = variant(p), n = photos(p).length;
   const b = [];
+  if (promoOn(p)) b.push(`<span class="badge promo">-${PROMO.descuento}% OFF</span>`);
   if (out) b.push('<span class="badge out">Sin stock</span>');
   if (p.etiqueta) b.push(`<span class="badge${p.sec === 'navidad' ? ' gold' : ''}">${esc(p.etiqueta)}</span>`);
   const badge = (b.length ? `<div class="badges">${b.join('')}</div>` : '') + (p.luces ? `<div class="lightwrap"><span class="badge lights">✦ ${LUCES[p.luces]}</span></div>` : '');
@@ -434,32 +484,33 @@ function openViewer(p) {
   const list = photos(p); let i = 0;
   const draw = () => { $('#vbox').innerHTML = `<button class="x" onclick="closeAll()" aria-label="Cerrar">×</button><img class="big" src="${pic(list[i])}" alt="${esc(p.nombre)}">
     ${list.length > 1 ? `<div class="thumbs">${list.map((k, j) => `<img src="${pic(k)}" class="${j === i ? 'on' : ''}" data-j="${j}" alt="">`).join('')}</div>` : ''}
-    <div class="cap"><span>${esc(p.nombre)}${variant(p) ? ' · ' + esc(variant(p).nombre) : ''}</span><span>${prc(p) == null ? 'Consultar precio' : fmt(prc(p))}</span></div>`;
+    <div class="cap"><span>${esc(p.nombre)}${variant(p) ? ' · ' + esc(variant(p).nombre) : ''}</span><span>${prc(p) == null ? 'Consultar precio' : (promoOn(p) ? `<s style="color:#9a9188;font-size:13px">${fmt(base(p))}</s> <b style="color:#b3232b">${fmt(prc(p))}</b>` : fmt(prc(p)))}</span></div>`;
     $('#vbox').querySelectorAll('.thumbs img').forEach(t => t.onclick = () => { i = +t.dataset.j; draw(); }); };
   draw(); $('#viewer').classList.add('open');
 }
 
 const items = () => Object.entries(cart).filter(([, q]) => q > 0).map(([key, q]) => {
   const [id, vn] = key.split('|'), p = find(id), v = vn ? p.variantes.find(x => x.nombre === vn) : null;
-  return { key, qty: q, precio: prc(p, v), unidad: p.unidad, nombre: p.nombre + (v ? ` (${v.nombre})` : ''), img: (v && v.img) || p.img };
+  return { key, qty: q, precio: prc(p, v), antes: base(p, v), promo: promoOn(p), unidad: p.unidad, nombre: p.nombre + (v ? ` (${v.nombre})` : ''), img: (v && v.img) || p.img };
 });
 const total = () => items().reduce((s, x) => s + (x.precio || 0) * x.qty, 0);
 const pend = () => items().some(x => x.precio == null);
+const ahorro = () => items().reduce((s, x) => s + (x.promo && x.precio != null ? (x.antes - x.precio) * x.qty : 0), 0);
 const lineP = x => x.precio == null ? 'Precio a confirmar' : fmt(x.precio * x.qty);
 function update() { $('#count').textContent = items().reduce((s, x) => s + x.qty, 0); if ($('#modal').classList.contains('open')) renderCart(); }
 
 function renderCart() {
   const list = items();
   if (!list.length) { $('#box').innerHTML = '<h3>Mi pedido</h3><p>Todavía no agregaste productos.</p><div class="actions"><button class="btn" onclick="closeAll()">Ver productos</button></div>'; return; }
-  $('#box').innerHTML = '<h3>Mi pedido</h3>' + list.map(x => `<div class="line"><img src="${pic(x.img)}" alt=""><div><div class="n">${esc(x.nombre)}</div><div class="p">${x.precio == null ? 'Precio a confirmar' : fmt(x.precio) + (x.unidad ? ' ' + x.unidad : '')}</div></div>
+  $('#box').innerHTML = '<h3>Mi pedido</h3>' + list.map(x => `<div class="line"><img src="${pic(x.img)}" alt=""><div><div class="n">${esc(x.nombre)}</div><div class="p">${x.precio == null ? 'Precio a confirmar' : (x.promo ? `<s>${fmt(x.antes)}</s> ` : '') + fmt(x.precio) + (x.unidad ? ' ' + x.unidad : '')}${x.promo ? ` <span class="save">· ${PROMO.descuento}% OFF</span>` : ''}</div></div>
     <div class="qty"><button onclick="chg('${x.key}',-1)" aria-label="Quitar uno">−</button><span>${x.qty}</span><button onclick="chg('${x.key}',1)" aria-label="Agregar uno">+</button></div></div>`).join('') +
-    `<div class="total"><span>Total${pend() ? ' parcial' : ''}</span><strong>${fmt(total())}</strong></div><p class="hint">${pend() ? 'Algunos productos tienen precio a confirmar. ' : ''}Al enviar, se abre WhatsApp con tu pedido listo para que nos confirmes disponibilidad.</p>
+    `<div class="total"><span>Total${pend() ? ' parcial' : ''}</span><strong>${fmt(total())}</strong></div>${ahorro() ? `<div class="savebox">🎁 Con la promo Navidad ahorrás ${fmt(ahorro())}</div>` : ''}<p class="hint">${pend() ? 'Algunos productos tienen precio a confirmar. ' : ''}Al enviar, se abre WhatsApp con tu pedido listo para que nos confirmes disponibilidad.</p>
     <div class="actions"><button class="btn light" onclick="closeAll()">Seguir viendo</button><button class="btn wa" onclick="sendWA()">Enviar pedido por WhatsApp</button></div>`;
 }
 function chg(key, d) { cart[key] = Math.max(0, (cart[key] || 0) + d); update(); }
 function closeAll() { document.querySelectorAll('.modal').forEach(m => m.classList.remove('open')); }
 function sendWA() {
-  const msg = '¡Hola Casa Raíz! Quiero consultar por este pedido:\n\n' + items().map(x => `• ${x.qty} x ${x.nombre} — ${lineP(x)}`).join('\n') + `\n\nTotal${pend() ? ' parcial (sin los productos a confirmar)' : ''}: ${fmt(total())}\n\n¿Me confirman disponibilidad${pend() ? ' y precios' : ''}?`;
+  const msg = '¡Hola Casa Raíz! Quiero consultar por este pedido:\n\n' + items().map(x => `• ${x.qty} x ${x.nombre} — ${lineP(x)}${x.promo ? ` (${PROMO.descuento}% OFF Navidad)` : ''}`).join('\n') + `${ahorro() ? `\n\n🎁 Ahorro con promo Navidad: ${fmt(ahorro())}` : ''}\n\nTotal${pend() ? ' parcial (sin los productos a confirmar)' : ''}: ${fmt(total())}\n\n¿Me confirman disponibilidad${pend() ? ' y precios' : ''}?`;
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
 }
 $('#cart').addEventListener('click', () => { renderCart(); $('#modal').classList.add('open'); });
