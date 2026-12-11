@@ -69,7 +69,8 @@
    "precio": 21000,
    "img": "d57798b2bd.webp",
    "fotos": [],
-   "luces": "led"
+   "luces": "led",
+   "stock": false
   },
   {
    "id": "baseran-lumi",
@@ -81,7 +82,8 @@
    "precio": 21000,
    "img": "7e3823a2a1.webp",
    "fotos": [],
-   "luces": "led"
+   "luces": "led",
+   "stock": false
   },
   {
    "id": "geo-lumi",
@@ -93,7 +95,8 @@
    "precio": 25000,
    "img": "8982054153.webp",
    "fotos": [],
-   "luces": "led"
+   "luces": "led",
+   "stock": false
   },
   {
    "id": "torrepin-lumi",
@@ -105,7 +108,8 @@
    "precio": 25000,
    "img": "b3e554126c.webp",
    "fotos": [],
-   "luces": "led"
+   "luces": "led",
+   "stock": false
   },
   {
    "id": "ranu-ind",
@@ -117,7 +121,8 @@
    "precio": 17500,
    "img": "273c5b7d05.webp",
    "fotos": [],
-   "luces": "led"
+   "luces": "led",
+   "stock": false
   },
   {
    "id": "pino-magdalena",
@@ -209,7 +214,8 @@
    "desc": "Medida: 22 cm · Para colgar",
    "precio": 6500,
    "img": "57807c3eae.webp",
-   "fotos": []
+   "fotos": [],
+   "stock": false
   },
   {
    "id": "noel-estrellas",
@@ -220,7 +226,8 @@
    "desc": "Para colgar",
    "precio": null,
    "img": "ef68c2aa55.webp",
-   "fotos": []
+   "fotos": [],
+   "stock": false
   },
   {
    "id": "bolsito-noel",
@@ -231,7 +238,8 @@
    "desc": "Para colgar",
    "precio": null,
    "img": "0e2a3cb18d.webp",
-   "fotos": []
+   "fotos": [],
+   "stock": false
   },
   {
    "id": "arbolito",
@@ -719,7 +727,8 @@
     {
      "nombre": "Garden olivo",
      "img": "d882d70ac1.webp",
-     "precio": 6100
+     "precio": 6100,
+     "stock": false
     }
    ]
   },
@@ -913,7 +922,8 @@
     {
      "nombre": "Hojas variegadas",
      "img": "811b5f8675.webp",
-     "precio": 15300
+     "precio": 15300,
+     "stock": false
     },
     {
      "nombre": "Eucalipto",
@@ -1153,5 +1163,5 @@
    "fotos": []
   }
  ],
- "generado": "2026-12-11T18:04:34"
+ "generado": "2026-12-11T18:11:40"
 }
