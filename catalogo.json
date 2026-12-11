@@ -299,7 +299,8 @@
      "nombre": "Doradas",
      "color": "#d4af37",
      "img": "38f29da7a8.webp",
-     "precio": 10000
+     "precio": 10000,
+     "stock": false
     },
     {
      "nombre": "Rojas",
@@ -308,7 +309,8 @@
      "fotos": [
       "d2c766af36.webp"
      ],
-     "precio": 10000
+     "precio": 10000,
+     "stock": false
     },
     {
      "nombre": "Plateadas",
@@ -320,7 +322,8 @@
      "nombre": "Doradas y champagne",
      "color": "linear-gradient(135deg,#d4af37 50%,#e8c9a8 50%)",
      "img": "ea465c9723.webp",
-     "precio": 10000
+     "precio": 10000,
+     "stock": false
     }
    ]
   },
@@ -334,7 +337,8 @@
    "precio": 10000,
    "img": "2566b6b5b4.webp",
    "fotos": [],
-   "etiqueta": "Incluye packaging"
+   "etiqueta": "Incluye packaging",
+   "stock": false
   },
   {
    "id": "cesta-mini-cordon",
@@ -1143,5 +1147,5 @@
    "fotos": []
   }
  ],
- "generado": "2026-12-11T00:53:52"
+ "generado": "2026-12-11T17:47:12"
 }
