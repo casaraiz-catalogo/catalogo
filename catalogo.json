@@ -193,7 +193,8 @@
    "desc": "Medida: 22 cm · Para colgar",
    "precio": 6500,
    "img": "57807c3eae.webp",
-   "fotos": []
+   "fotos": [],
+   "stock": false
   },
   {
    "id": "noel-estrellas",
@@ -1141,5 +1142,5 @@
    "fotos": []
   }
  ],
- "generado": "2026-12-11T18:31:18"
+ "generado": "2026-12-11T18:31:58"
 }
