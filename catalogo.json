@@ -3,6 +3,27 @@
  "whatsapp": "5492604000726",
  "secciones": [
   {
+   "nombre": "Navidad",
+   "id": "navidad",
+   "estilo": "navidad",
+   "antetitulo": "Línea Navidad",
+   "titulo": "Navidad con alma",
+   "subtitulo": "Pequeños detalles que llenan de magia tu hogar.",
+   "banner": "4d014d40ff.webp",
+   "categorias": [
+    "Pesebres y deco con luz",
+    "Papás Noel y duendes",
+    "Velas y pinos decorativos",
+    "Adornos para el arbolito"
+   ],
+   "orden": 1,
+   "desde": "",
+   "hasta": "",
+   "descuento": 15,
+   "textoPromo": "en toda la línea Navidad",
+   "boton": "VER LÍNEA NAVIDAD"
+  },
+  {
    "nombre": "Hogar",
    "id": "hogar",
    "estilo": "simple",
@@ -1142,5 +1163,5 @@
    "fotos": []
   }
  ],
- "generado": "2026-12-11T18:31:58"
+ "generado": "2026-12-11T18:35:52"
 }
