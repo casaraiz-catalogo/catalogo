@@ -126,7 +126,7 @@
    "cat": "Velas y pinos decorativos",
    "nombre": "Pino Magdalena",
    "desc": "Madera con estrellas caladas",
-   "precio": 20000,
+   "precio": 10000,
    "img": "d84d3f190c.webp",
    "fotos": []
   },
@@ -1143,5 +1143,5 @@
    "fotos": []
   }
  ],
- "generado": "2026-12-11T00:48:54"
+ "generado": "2026-12-11T00:51:23"
 }
