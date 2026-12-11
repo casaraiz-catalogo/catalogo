@@ -1172,7 +1172,29 @@
    "precio": 10000,
    "img": "",
    "fotos": []
+  },
+  {
+   "id": "p125",
+   "sec": "",
+   "secs": [],
+   "cat": "Sin clasificar",
+   "nombre": "Maceta Barro Rustica n°14",
+   "desc": "",
+   "precio": 11500,
+   "img": "",
+   "fotos": []
+  },
+  {
+   "id": "p126",
+   "sec": "",
+   "secs": [],
+   "cat": "Sin clasificar",
+   "nombre": "Maceta Barro Rustica n°16",
+   "desc": "",
+   "precio": 13000,
+   "img": "",
+   "fotos": []
   }
  ],
- "generado": "2026-12-11T19:05:13"
+ "generado": "2026-12-11T19:06:48"
 }
