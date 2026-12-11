@@ -1,0 +1,1147 @@
+{
+ "negocio": "Casa Raíz",
+ "whatsapp": "5492604000726",
+ "secciones": [
+  {
+   "nombre": "Navidad",
+   "id": "navidad",
+   "estilo": "navidad",
+   "antetitulo": "Línea Navidad",
+   "titulo": "Navidad con alma",
+   "subtitulo": "Pequeños detalles que llenan de magia tu hogar.",
+   "banner": "4d014d40ff.webp",
+   "categorias": [
+    "Pesebres y deco con luz",
+    "Papás Noel y duendes",
+    "Velas y pinos decorativos",
+    "Adornos para el arbolito"
+   ],
+   "orden": 1,
+   "desde": "",
+   "hasta": "",
+   "descuento": 15,
+   "textoPromo": "en toda la línea Navidad",
+   "boton": "VER LÍNEA NAVIDAD"
+  },
+  {
+   "nombre": "Hogar",
+   "id": "hogar",
+   "estilo": "simple",
+   "antetitulo": "Una selección para vos",
+   "titulo": "REGALOS Y DECO PARA EL HOGAR",
+   "subtitulo": "Encontrá ese detalle que estabas buscando.",
+   "banner": "",
+   "categorias": [
+    "Canastos y organizadores",
+    "Figuras y palabras decorativas",
+    "Plantas, floreros y macetas",
+    "Aromatizadores y velas",
+    "Bandejas, portallaves y accesorios"
+   ],
+   "orden": 2,
+   "desde": "",
+   "hasta": "",
+   "descuento": 0,
+   "textoPromo": "",
+   "boton": "REGALOS Y DECO"
+  }
+ ],
+ "productos": [
+  {
+   "id": "belen-lumi",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Pesebres y deco con luz",
+   "nombre": "Belén Lumi",
+   "desc": "Medidas: 16 × 9 × 7 cm",
+   "precio": 21000,
+   "img": "072c8483af.webp",
+   "fotos": [],
+   "luces": "led"
+  },
+  {
+   "id": "pesebre-lumi",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Pesebres y deco con luz",
+   "nombre": "Pesebre Lumi",
+   "desc": "Medidas: 16 × 14 × 7 cm",
+   "precio": 21000,
+   "img": "d57798b2bd.webp",
+   "fotos": [],
+   "luces": "led"
+  },
+  {
+   "id": "baseran-lumi",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Pesebres y deco con luz",
+   "nombre": "Baseran Lumi",
+   "desc": "",
+   "precio": 21000,
+   "img": "7e3823a2a1.webp",
+   "fotos": [],
+   "luces": "led"
+  },
+  {
+   "id": "geo-lumi",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Pesebres y deco con luz",
+   "nombre": "Geo Lumi",
+   "desc": "",
+   "precio": 25000,
+   "img": "8982054153.webp",
+   "fotos": [],
+   "luces": "led"
+  },
+  {
+   "id": "torrepin-lumi",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Pesebres y deco con luz",
+   "nombre": "Torrepin Lumi",
+   "desc": "Medidas: 35 × 14 × 7 cm",
+   "precio": 25000,
+   "img": "b3e554126c.webp",
+   "fotos": [],
+   "luces": "led"
+  },
+  {
+   "id": "ranu-ind",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Pesebres y deco con luz",
+   "nombre": "Ranu Ind",
+   "desc": "Medidas: 18 × 11 × 7 cm",
+   "precio": 17500,
+   "img": "273c5b7d05.webp",
+   "fotos": [],
+   "luces": "led"
+  },
+  {
+   "id": "pino-magdalena",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Velas y pinos decorativos",
+   "nombre": "Pino Magdalena",
+   "desc": "Madera con estrellas caladas",
+   "precio": 10000,
+   "img": "d84d3f190c.webp",
+   "fotos": []
+  },
+  {
+   "id": "noel-sentado",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Papá Noel Sentado",
+   "desc": "",
+   "precio": 25000,
+   "img": "7d09d79455.webp",
+   "fotos": [],
+   "luces": "interior"
+  },
+  {
+   "id": "noel-pie",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Papá Noel de Pie",
+   "desc": "",
+   "precio": 16500,
+   "img": "1937303a05.webp",
+   "fotos": [],
+   "luces": "interior"
+  },
+  {
+   "id": "noel-muneco",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Muñeco Papá Noel",
+   "desc": "",
+   "precio": 15200,
+   "img": "c87e814135.webp",
+   "fotos": [],
+   "luces": "interior"
+  },
+  {
+   "id": "duende-gris",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Duende Gris",
+   "desc": "Medida: 20 cm",
+   "precio": 13200,
+   "img": "fdca7709fd.webp",
+   "fotos": [],
+   "luces": "interior"
+  },
+  {
+   "id": "duende-botones",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Duende Botones",
+   "desc": "Medida: 14 cm · Para colgar",
+   "precio": 5000,
+   "img": "6d5bac5937.webp",
+   "fotos": []
+  },
+  {
+   "id": "noel-bota",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Papá Noel Bota Roja",
+   "desc": "Medida: 23 cm · Para colgar",
+   "precio": 9500,
+   "img": "af7f8555eb.webp",
+   "fotos": []
+  },
+  {
+   "id": "noel-colgante",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Papá Noel Colgante",
+   "desc": "Medida: 22 cm · Para colgar",
+   "precio": 6500,
+   "img": "57807c3eae.webp",
+   "fotos": []
+  },
+  {
+   "id": "noel-estrellas",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Colgante Papá Noel con Estrellas",
+   "desc": "Para colgar",
+   "precio": null,
+   "img": "ef68c2aa55.webp",
+   "fotos": []
+  },
+  {
+   "id": "bolsito-noel",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Papás Noel y duendes",
+   "nombre": "Bolsito Papá Noel",
+   "desc": "Para colgar",
+   "precio": null,
+   "img": "0e2a3cb18d.webp",
+   "fotos": []
+  },
+  {
+   "id": "arbolito",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Velas y pinos decorativos",
+   "nombre": "Arbolito Navideño",
+   "desc": "Medida: 19 cm · Base de madera",
+   "precio": 7500,
+   "img": "69abdbebe2.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Dorado",
+     "color": "#c9a646",
+     "img": "69abdbebe2.webp",
+     "precio": 7500
+    },
+    {
+     "nombre": "Verde",
+     "color": "#2f5b3b",
+     "img": "c0cfdb10bc.webp",
+     "precio": 7500
+    }
+   ]
+  },
+  {
+   "id": "velas-lata",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Velas y pinos decorativos",
+   "nombre": "Vela Navideña en Lata",
+   "desc": "Elegí el diseño de la tapa",
+   "precio": 8000,
+   "img": "1a4d58efad.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Año nuevo, sueños nuevos",
+     "color": "#4a2f2a"
+    },
+    {
+     "nombre": "Pide un deseo",
+     "color": "#1f4a40"
+    },
+    {
+     "nombre": "Fiestas mágicas",
+     "color": "#f0d9c4"
+    }
+   ]
+  },
+  {
+   "id": "bolas-12",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Adornos para el arbolito",
+   "nombre": "Set de 12 Bolas",
+   "desc": "12 unidades · Caja casita",
+   "precio": 10000,
+   "img": "38f29da7a8.webp",
+   "fotos": [],
+   "etiqueta": "Incluye packaging",
+   "variantes": [
+    {
+     "nombre": "Doradas",
+     "color": "#d4af37",
+     "img": "38f29da7a8.webp",
+     "precio": 10000
+    },
+    {
+     "nombre": "Rojas",
+     "color": "#b5121b",
+     "img": "004b0c0495.webp",
+     "fotos": [
+      "d2c766af36.webp"
+     ],
+     "precio": 10000
+    },
+    {
+     "nombre": "Plateadas",
+     "color": "#c9c9c9",
+     "img": "45881a8eb9.webp",
+     "precio": 10000
+    },
+    {
+     "nombre": "Doradas y champagne",
+     "color": "linear-gradient(135deg,#d4af37 50%,#e8c9a8 50%)",
+     "img": "ea465c9723.webp",
+     "precio": 10000
+    }
+   ]
+  },
+  {
+   "id": "bolas-6",
+   "sec": "Navidad",
+   "secs": [],
+   "cat": "Adornos para el arbolito",
+   "nombre": "Set de 6 Bolas Rojas y Blancas",
+   "desc": "6 unidades",
+   "precio": 10000,
+   "img": "2566b6b5b4.webp",
+   "fotos": [],
+   "etiqueta": "Incluye packaging"
+  },
+  {
+   "id": "cesta-mini-cordon",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Canastos y organizadores",
+   "nombre": "Cesta Mini Cordón",
+   "desc": "Medida aprox.: 16 × 6 cm",
+   "precio": 7500,
+   "img": "395715f78e.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "ovalada",
+     "img": "395715f78e.webp",
+     "precio": 7500
+    },
+    {
+     "nombre": "circular",
+     "img": "395715f78e.webp",
+     "precio": 7500
+    }
+   ]
+  },
+  {
+   "id": "cesto-tusor",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Canastos y organizadores",
+   "nombre": "Cesto Tusor Estampado",
+   "desc": "Medida aprox.: 15 × 14 cm",
+   "precio": 5800,
+   "img": "076ad8476e.webp",
+   "fotos": []
+  },
+  {
+   "id": "colgante-home-amor",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Colgante HOME / AMOR",
+   "desc": "Melamina",
+   "precio": 8500,
+   "img": "a9e4e7ca93.webp",
+   "fotos": []
+  },
+  {
+   "id": "palabra-home",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Palabra Corpórea HOME",
+   "desc": "Melamina",
+   "precio": 9500,
+   "img": "f580f90eb0.webp",
+   "fotos": []
+  },
+  {
+   "id": "imanes",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Imanes Decorativos",
+   "desc": "Melamina",
+   "precio": 1000,
+   "img": "d57e20d23f.webp",
+   "fotos": [],
+   "unidad": "c/u"
+  },
+  {
+   "id": "aromatizadores",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Aromatizadores de Ambiente",
+   "desc": "125 cc",
+   "precio": 7000,
+   "img": "6cb641a1ca.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Coco vainilla",
+     "img": "6cb641a1ca.webp",
+     "precio": 7000
+    },
+    {
+     "nombre": "Naranja pimienta",
+     "img": "6cb641a1ca.webp",
+     "precio": 7000
+    },
+    {
+     "nombre": "Frutas dulces y jazmín",
+     "img": "6cb641a1ca.webp",
+     "precio": 7000
+    },
+    {
+     "nombre": "Menta, limón y jengibre",
+     "img": "6cb641a1ca.webp",
+     "precio": 7000
+    },
+    {
+     "nombre": "Tropical",
+     "img": "6cb641a1ca.webp",
+     "precio": 7000
+    },
+    {
+     "nombre": "Peonías y orquídeas",
+     "img": "6cb641a1ca.webp",
+     "precio": 7000
+    }
+   ]
+  },
+  {
+   "id": "velita-soja",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Velita de Soja en Frasco",
+   "desc": "Cera de soja",
+   "precio": 2900,
+   "img": "a6506d575e.webp",
+   "fotos": []
+  },
+  {
+   "id": "vela-burbuja",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Vela Burbuja",
+   "desc": "Precio individual",
+   "precio": 3800,
+   "img": "012e5e6c36.webp",
+   "fotos": []
+  },
+  {
+   "id": "jabones",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Jabones Artesanales",
+   "desc": "70 g",
+   "precio": 4500,
+   "img": "fcac2413c2.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Amor",
+     "img": "fcac2413c2.webp",
+     "precio": 4500
+    },
+    {
+     "nombre": "Me amo",
+     "img": "fcac2413c2.webp",
+     "precio": 4500
+    }
+   ]
+  },
+  {
+   "id": "bandeja-momento",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Bandeja Momento",
+   "desc": "Melamina enchapada",
+   "precio": 8000,
+   "img": "8297d8523e.webp",
+   "fotos": []
+  },
+  {
+   "id": "contenedor-patagonia",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Canastos y organizadores",
+   "nombre": "Contenedor Patagonia",
+   "desc": "20 cm de diámetro · 16 cm de alto",
+   "precio": 10600,
+   "img": "4e301d577c.webp",
+   "fotos": []
+  },
+  {
+   "id": "amor-perruno",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Amor Perruno",
+   "desc": "Medidas: 10 × 18 × 1,8 cm",
+   "precio": 12000,
+   "img": "ba412d999f.webp",
+   "fotos": []
+  },
+  {
+   "id": "perros-not",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Perros Not",
+   "desc": "Medidas: 12 × 1,8 × 13 cm",
+   "precio": 12000,
+   "img": "55fed46514.webp",
+   "fotos": []
+  },
+  {
+   "id": "amor-felino",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Amor Felino",
+   "desc": "Medidas: 10 × 18 × 1,8 cm",
+   "precio": 12000,
+   "img": "ba6ab991d0.webp",
+   "fotos": []
+  },
+  {
+   "id": "cuadro-zoo",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Cuadro Zoo",
+   "desc": "20 × 20 cm · MDF · Precio por unidad",
+   "precio": 14000,
+   "img": "6de50e834f.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Elefante"
+    },
+    {
+     "nombre": "Jirafa"
+    },
+    {
+     "nombre": "Conejo"
+    }
+   ]
+  },
+  {
+   "id": "colgante-amelia",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Colgante Amelia",
+   "desc": "Madera con cristal colgante · Varios diseños",
+   "precio": 7300,
+   "img": "ab5df96db5.webp",
+   "fotos": []
+  },
+  {
+   "id": "vela-boho",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Vela de Soja Boho",
+   "desc": "250 cc · Con colgante de cerámica",
+   "precio": 12500,
+   "img": "bb8666c693.webp",
+   "fotos": []
+  },
+  {
+   "id": "vela-lidia",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Vela de Soja Lidia",
+   "desc": "Diámetro: 9 cm",
+   "precio": 15000,
+   "img": "fb8e3a2e7c.webp",
+   "fotos": []
+  },
+  {
+   "id": "vela-olivia",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Vela Olivia",
+   "desc": "Diámetro: 7 cm",
+   "precio": 7500,
+   "img": "10fc2a1dc8.webp",
+   "fotos": []
+  },
+  {
+   "id": "vela-genova",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Vela Génova",
+   "desc": "Circular: 4,5 × 5,5 cm · Cuadrada: 5 × 5 cm",
+   "precio": 8900,
+   "img": "4f5b85c116.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Circular",
+     "img": "4f5b85c116.webp",
+     "precio": 8900
+    },
+    {
+     "nombre": "Cuadrada",
+     "img": "4f5b85c116.webp",
+     "precio": 8900
+    }
+   ]
+  },
+  {
+   "id": "difusor-puli",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Difusor Puli",
+   "desc": "100 cc · Incluye varillas de bambú, flor de tela y flores secas",
+   "precio": 9500,
+   "img": "db83e2797f.webp",
+   "fotos": []
+  },
+  {
+   "id": "difusor-krabi",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Difusor Krabi",
+   "desc": "100 cc · Incluye varillas de bambú, flor de tela y flores secas",
+   "precio": 9500,
+   "img": "1c94a714f3.webp",
+   "fotos": []
+  },
+  {
+   "id": "portasahumerio",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Portasahumerio Circular de Cerámica",
+   "desc": "Cerámica",
+   "precio": 4800,
+   "img": "c39cdcc18a.webp",
+   "fotos": []
+  },
+  {
+   "id": "bandeja-ginko",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Bandeja Ginko",
+   "desc": "Medida: 30 × 15 cm · Melamina enchapada",
+   "precio": 8000,
+   "img": "e8e2e8322f.webp",
+   "fotos": []
+  },
+  {
+   "id": "bandeja-amor",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Bandeja Amor",
+   "desc": "Medida: 31 × 12 cm · Melamina enchapada",
+   "precio": 8000,
+   "img": "246dba7cb0.webp",
+   "fotos": []
+  },
+  {
+   "id": "portavela",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Portavela",
+   "desc": "Medida: 11 × 8 cm · Melamina enchapada · Diferentes motivos",
+   "precio": 6100,
+   "img": "d882d70ac1.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Rama",
+     "img": "d882d70ac1.webp",
+     "precio": 6100
+    },
+    {
+     "nombre": "Garden olivo",
+     "img": "d882d70ac1.webp",
+     "precio": 6100
+    }
+   ]
+  },
+  {
+   "id": "perchero-orbital",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Perchero Orbital",
+   "desc": "",
+   "precio": 19800,
+   "img": "f143852ab2.webp",
+   "fotos": []
+  },
+  {
+   "id": "perchero-baston",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Perchero Bastón",
+   "desc": "",
+   "precio": 19800,
+   "img": "a6d827d284.webp",
+   "fotos": []
+  },
+  {
+   "id": "siri-recto",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Siri Recto",
+   "desc": "Portallaves con estante",
+   "precio": 16000,
+   "img": "783fd9efd2.webp",
+   "fotos": []
+  },
+  {
+   "id": "matero-patagonia",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Matero Patagonia",
+   "desc": "Medida: 45 × 35 cm",
+   "precio": 7500,
+   "img": "e269bca2c1.webp",
+   "fotos": []
+  },
+  {
+   "id": "canasto-circ-alg",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Canastos y organizadores",
+   "nombre": "Canasto Organizador Circular",
+   "desc": "Algodón y fibra natural",
+   "precio": 32700,
+   "img": "840f1ebb4e.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "31 × 19 cm",
+     "img": "840f1ebb4e.webp",
+     "precio": 32700
+    },
+    {
+     "nombre": "28 × 17 cm",
+     "img": "f6b5dcfdb8.webp",
+     "precio": 29500
+    },
+    {
+     "nombre": "24 × 15 cm",
+     "img": "1f3db44c8e.webp",
+     "precio": 28200
+    }
+   ]
+  },
+  {
+   "id": "canasto-alg",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Canastos y organizadores",
+   "nombre": "Canasto Organizador",
+   "desc": "Algodón y fibra natural",
+   "precio": 30500,
+   "img": "5d076f2096.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "39 × 30 × 18 cm",
+     "img": "5d076f2096.webp",
+     "precio": 30500
+    },
+    {
+     "nombre": "35 × 27 × 14 cm",
+     "img": "7bc1ac5101.webp",
+     "precio": 27300
+    },
+    {
+     "nombre": "30 × 24 × 14 cm",
+     "img": "49181dc834.webp",
+     "precio": 24500
+    }
+   ]
+  },
+  {
+   "id": "canasto-red-fibra",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Canastos y organizadores",
+   "nombre": "Canasto Organizador Redondo",
+   "desc": "Fibra natural",
+   "precio": 26000,
+   "img": "0e16d48cfc.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "28 × 18 cm",
+     "img": "0e16d48cfc.webp",
+     "precio": 26000
+    },
+    {
+     "nombre": "23 × 15 cm",
+     "img": "567201f281.webp",
+     "precio": 24200
+    },
+    {
+     "nombre": "21 × 11 cm",
+     "img": "3c6e2053f2.webp",
+     "precio": 20500
+    }
+   ]
+  },
+  {
+   "id": "plantero",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Plantas, floreros y macetas",
+   "nombre": "Plantero",
+   "desc": "20 cm de alto · 21 cm de diámetro",
+   "precio": 19800,
+   "img": "c1acff4f08.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "21 cm de diámetro",
+     "img": "c1acff4f08.webp",
+     "precio": 19800
+    },
+    {
+     "nombre": "24 cm de diámetro",
+     "img": "c1acff4f08.webp",
+     "desc": "22 cm de alto · 24 cm de diámetro",
+     "precio": 25000
+    }
+   ]
+  },
+  {
+   "id": "violetero",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Plantas, floreros y macetas",
+   "nombre": "Violetero de Vidrio",
+   "desc": "Medida: 17 × 3 cm",
+   "precio": 9300,
+   "img": "6f64956bbb.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Boca angosta",
+     "img": "6f64956bbb.webp",
+     "precio": 9300
+    },
+    {
+     "nombre": "Boca rectangular",
+     "img": "7658bea9de.webp",
+     "desc": "Medida: 15 × 2,5 cm",
+     "precio": 8500
+    }
+   ]
+  },
+  {
+   "id": "planta-artificial",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Plantas, floreros y macetas",
+   "nombre": "Planta Artificial con Maceta Gris",
+   "desc": "Altura: 31 cm",
+   "precio": 15300,
+   "img": "811b5f8675.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Hojas variegadas",
+     "img": "811b5f8675.webp",
+     "precio": 15300
+    },
+    {
+     "nombre": "Eucalipto",
+     "img": "369e282302.webp",
+     "desc": "Altura: 29 cm",
+     "precio": 15300
+    }
+   ]
+  },
+  {
+   "id": "llamador-angeles",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Llamador de Ángeles",
+   "desc": "Metal y madera · 55 cm",
+   "precio": 14000,
+   "img": "30ecc73263.webp",
+   "fotos": []
+  },
+  {
+   "id": "familia-4",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Familia x 4",
+   "desc": "Medidas: 19 × 12 × 1,8 cm",
+   "precio": 12000,
+   "img": "a97b82646e.webp",
+   "fotos": []
+  },
+  {
+   "id": "familia-3",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Familia x 3",
+   "desc": "Medidas: 25 × 12 × 1,8 cm",
+   "precio": 12000,
+   "img": "e3037e70e7.webp",
+   "fotos": []
+  },
+  {
+   "id": "sagrada-familia",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Sagrada Familia",
+   "desc": "Medidas: 12 × 19 × 1,8 cm",
+   "precio": 12500,
+   "img": "0e2ca17dda.webp",
+   "fotos": []
+  },
+  {
+   "id": "san-valentin",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "San Valentín",
+   "desc": "Medidas: 14 × 1,8 × 13 cm",
+   "precio": 11300,
+   "img": "1202a96f9c.webp",
+   "fotos": []
+  },
+  {
+   "id": "moto-mujer",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Moto Mujer",
+   "desc": "Medidas: 14 × 18 × 1,8 cm",
+   "precio": 11300,
+   "img": "06c9356bf6.webp",
+   "fotos": []
+  },
+  {
+   "id": "bici-mujer",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Bici Mujer",
+   "desc": "Medidas: 14 × 15 × 1,8 cm",
+   "precio": 11300,
+   "img": "e0ceea78a9.webp",
+   "fotos": []
+  },
+  {
+   "id": "portallaves-redo",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Portallaves Redo",
+   "desc": "Medidas: 24 × 12 × 1,8 cm · Con estante",
+   "precio": 17500,
+   "img": "383541e4ea.webp",
+   "fotos": []
+  },
+  {
+   "id": "palabra-smile",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Palabra Smile",
+   "desc": "Medidas: 29 × 8 × 1,8 cm",
+   "precio": 9500,
+   "img": "fa3b14d2cf.webp",
+   "fotos": []
+  },
+  {
+   "id": "palabra-familia",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Palabra Familia",
+   "desc": "Medidas: 15 × 8 × 1,8 cm",
+   "precio": 9500,
+   "img": "f6a09e4373.webp",
+   "fotos": []
+  },
+  {
+   "id": "palabra-amor",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Palabra Amor",
+   "desc": "Medidas: 28 × 9 × 1,8 cm",
+   "precio": 9500,
+   "img": "3d38cfbe0e.webp",
+   "fotos": []
+  },
+  {
+   "id": "papa-mama-bebe",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Figuras y palabras decorativas",
+   "nombre": "Papá o Mamá y Bebé",
+   "desc": "Medidas: 11 × 12 × 1,8 cm",
+   "precio": 11300,
+   "img": "0c0eea4413.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Papá y bebé",
+     "img": "0c0eea4413.webp"
+    },
+    {
+     "nombre": "Mamá y bebé",
+     "img": "f75a4e4be2.webp"
+    }
+   ]
+  },
+  {
+   "id": "bandeja-minka",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Bandeja Minka",
+   "desc": "Medida: 18 × 10 cm",
+   "precio": 8000,
+   "img": "b9fccd511f.webp",
+   "fotos": [],
+   "variantes": [
+    {
+     "nombre": "Chica",
+     "img": "b9fccd511f.webp",
+     "precio": 8000
+    },
+    {
+     "nombre": "Grande",
+     "img": "b9fccd511f.webp",
+     "desc": "Medida: 23 × 11,5 cm",
+     "precio": 10300
+    }
+   ]
+  },
+  {
+   "id": "bandeja-monstera",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Bandeja Monstera",
+   "desc": "Medidas: 27 × 28 × 5,5 cm",
+   "precio": 9500,
+   "img": "89e834828a.webp",
+   "fotos": []
+  },
+  {
+   "id": "mate-bombilla",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Mate + Bombilla",
+   "desc": "Mate de madera con bombilla",
+   "precio": 10500,
+   "img": "cd42c2c816.webp",
+   "fotos": []
+  },
+  {
+   "id": "posavasos-garden",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Bandejas, portallaves y accesorios",
+   "nombre": "Posavasos Garden",
+   "desc": "Varios motivos",
+   "precio": 3400,
+   "img": "a937982302.webp",
+   "fotos": [],
+   "unidad": "c/u",
+   "variantes": [
+    {
+     "nombre": "ginko",
+     "img": "a937982302.webp",
+     "precio": 3400
+    },
+    {
+     "nombre": "rama",
+     "img": "a937982302.webp",
+     "precio": 3400
+    },
+    {
+     "nombre": "olivo",
+     "img": "a937982302.webp",
+     "precio": 3400
+    }
+   ]
+  },
+  {
+   "id": "flores-difusoras",
+   "sec": "Hogar",
+   "secs": [],
+   "cat": "Aromatizadores y velas",
+   "nombre": "Flores Difusoras",
+   "desc": "Flor de tela con cordón",
+   "precio": 3000,
+   "img": "699fe6e5f4.webp",
+   "fotos": []
+  }
+ ],
+ "generado": "2026-12-11T00:37:27"
+}
