@@ -1175,11 +1175,11 @@
   },
   {
    "id": "p125",
-   "sec": "",
+   "sec": "Hogar",
    "secs": [],
-   "cat": "Sin clasificar",
+   "cat": "Plantas, floreros y macetas",
    "nombre": "Maceta Barro Rustica n°14",
-   "desc": "",
+   "desc": "Sin planta.",
    "precio": 11500,
    "img": "fotos/maceta-barro-rustica-n-14-20261211191038.webp",
    "fotos": []
@@ -1196,5 +1196,5 @@
    "fotos": []
   }
  ],
- "generado": "2026-12-11T19:10:43"
+ "generado": "2026-12-11T19:11:13"
 }
