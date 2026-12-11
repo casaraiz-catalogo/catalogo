@@ -354,7 +354,8 @@
     {
      "nombre": "ovalada",
      "img": "395715f78e.webp",
-     "precio": 7500
+     "precio": 7500,
+     "stock": false
     },
     {
      "nombre": "circular",
@@ -422,12 +423,14 @@
     {
      "nombre": "Coco vainilla",
      "img": "6cb641a1ca.webp",
-     "precio": 7000
+     "precio": 7000,
+     "stock": false
     },
     {
      "nombre": "Naranja pimienta",
      "img": "6cb641a1ca.webp",
-     "precio": 7000
+     "precio": 7000,
+     "stock": false
     },
     {
      "nombre": "Frutas dulces y jazmín",
@@ -437,7 +440,8 @@
     {
      "nombre": "Menta, limón y jengibre",
      "img": "6cb641a1ca.webp",
-     "precio": 7000
+     "precio": 7000,
+     "stock": false
     },
     {
      "nombre": "Tropical",
@@ -471,7 +475,8 @@
    "desc": "Precio individual",
    "precio": 3800,
    "img": "012e5e6c36.webp",
-   "fotos": []
+   "fotos": [],
+   "stock": false
   },
   {
    "id": "jabones",
@@ -949,7 +954,8 @@
    "desc": "Medidas: 25 × 12 × 1,8 cm",
    "precio": 12000,
    "img": "e3037e70e7.webp",
-   "fotos": []
+   "fotos": [],
+   "stock": false
   },
   {
    "id": "sagrada-familia",
@@ -1147,5 +1153,5 @@
    "fotos": []
   }
  ],
- "generado": "2026-12-11T17:47:12"
+ "generado": "2026-12-11T18:04:34"
 }
